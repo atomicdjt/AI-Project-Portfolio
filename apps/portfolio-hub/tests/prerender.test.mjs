@@ -6,7 +6,7 @@ const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
 const origin = 'https://ai-project-portfolio-portfolio-hub.vercel.app';
 
 for (const [route, file, heading] of [
-  ['/', 'index.html', 'I turn ambiguous workflows into reviewable, local-first software.'],
+  ['/', 'index.html', 'Applied AI Systems &amp; Software Reliability'],
   ['/review', 'review.html', 'A five-minute technical proof review.'],
 ]) {
   test(`${route} serves meaningful content and its own metadata without JavaScript`, async () => {
@@ -32,7 +32,9 @@ for (const [route, file, heading] of [
       assert.match(html, /<title>Technical proof review \| David Turner<\/title>/);
       assert.match(html, /do not claim verified revenue/);
     } else {
-      assert.match(html, /They do not imply customers, revenue, broad adoption/);
+      assert.match(html, /lancedb\/lancedb\/pull\/4961/);
+      assert.ok(html.indexOf('id="external-proof"') < html.indexOf('id="flagships"'));
+      assert.match(html, /href="\/David-Turner-Resume\.pdf"/);
       assert.match(html, /griddynamics\/rosetta\/pull\/320/);
     }
   });
@@ -52,4 +54,21 @@ test('existing static flagship documents survive the build', async () => {
     assert.match(html, /<h1[ >]/);
     assert.ok(html.includes(`${origin}/projects/${slug}`));
   }
+});
+
+test('case studies have canonical metadata, five deep links, and upstream sources', async () => {
+  const html = await read('../dist/case-studies.html');
+  assert.match(html, /<h1>Engineering case studies<\/h1>/);
+  assert.match(html, /<title>Engineering Case Studies \| David Turner<\/title>/);
+  assert.ok(html.includes('<link rel="canonical" href="' + origin + '/case-studies"'));
+  for (const id of ['lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture']) {
+    assert.ok(html.includes('id="' + id + '"'), 'missing article ' + id);
+    assert.ok(html.includes('href="/case-studies#' + id + '"'), 'missing navigation to ' + id);
+  }
+  assert.match(html, /lancedb\/lancedb\/actions\/runs\/45604732052/);
+  const { rewrites } = JSON.parse(await read('../vercel.json'));
+  for (const path of ['/case-studies', '/case-studies/']) {
+    assert.equal(rewrites.find((rule) => rule.source === path || rule.source === '/(.*)')?.destination, '/case-studies.html');
+  }
+  assert.match(await read('../dist/David-Turner-Resume.pdf'), /^%PDF-/);
 });

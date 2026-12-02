@@ -27,6 +27,8 @@
 
 ## Fast Review
 
+- [LanceDB PR #4961](https://github.com/lancedb/lancedb/pull/4961) added free-threaded CPython 3.15 wheels. See the [hosted four-platform dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052), [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0), and [engineering case studies](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies).
+
 **Independent verification paths:** [Rosetta/CrewAI proof cases](https://github.com/atomicdjt/atomicdjt/blob/main/writing/engineering-proof-cases.md) · [TFB verification report](https://github.com/atomicdjt/trajectory-fidelity-bridge/blob/main/docs/VERIFICATION_REPORT.md) · [Validation Ledger checks](https://github.com/atomicdjt/validation-ledger/blob/main/docs/VALIDATION.md) · [WeaveStudio release verification](https://github.com/atomicdjt/weavestudio/blob/main/docs/RELEASE_VERIFICATION.md) · [Cosmic Atlas scientific reviewer guide](https://github.com/atomicdjt/cosmic-atlas-scientific/blob/main/docs/REVIEWER_QUICKSTART.md).
 
 These paths document test commands, source artifacts, and limits; a link is **not** proof that an independent evaluator has run the steps. Reviewer guides are available on the default branches of Trajectory Fidelity Bridge, Validation Ledger, and WeaveStudio. The official publication/release status remains governed by each repository's main branch and tagged releases.
@@ -44,7 +46,7 @@ These paths document test commands, source artifacts, and limits; a link is **no
 
 ## Writing & Technical Analysis
 
-- **[When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication)** — accepted and published by the ResearchOps Community on Medium on October 22, 2026.
+- **[When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904)** — published by the ResearchOps Community on Medium on October 19, 2026.
 - **[Your AI Agent Finished the Task. What Did It Actually Prove?](https://github.com/atomicdjt/atomicdjt/blob/main/writing/your-ai-agent-finished-the-task.md)** — canonical long-form article on verification boundaries for AI-agent work: what changed, what actually ran, what external state was observed, what independent challenge exists, and what remains unproven.
 - **[AgentMeasure: An Attributed Inference Boundary and a Synthetic Fixture](https://github.com/atomicdjt/atomicdjt/blob/main/writing/agentmeasure-inference-boundary.md)** — public attribution for a scoped observability contribution and the included ambiguity-preserving fixture, with direct source links and limits.
 
