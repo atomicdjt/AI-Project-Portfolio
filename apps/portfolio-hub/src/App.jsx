@@ -14,6 +14,11 @@ import {
 import { useMemo, useState } from 'react';
 import { trackCtaClicked, trackDemoStarted, trackGithubClicked, trackProjectViewed } from './analytics.js';
 
+import { caseStudies, caseStudiesRoute } from './caseStudies.js';
+
+const profile = 'https://github.com/atomicdjt';
+const linkedIn = 'https://www.linkedin.com/in/david-turner-6052491a2';
+const contact = 'mailto:davidelsey9513@gmail.com';
 const repoBase = 'https://github.com/atomicdjt/AI-Project-Portfolio';
 const imagePath = (fileName) => `/images/${fileName}`;
 
@@ -29,6 +34,7 @@ const projects = [
     source: 'https://github.com/atomicdjt/validation-ledger',
     caseStudy: '/projects/validation-ledger',
     image: imagePath('validation-ledger-dashboard.jpg'),
+    imageAlt: 'Validation Ledger dashboard with evidence and decision summaries',
     stack: ['React', 'TypeScript', 'Dexie', 'IndexedDB', 'Vercel'],
     summary: 'Local-first workspace for tracing source evidence through explicit hypotheses and decisions while keeping counterevidence and decision history inspectable.',
     evidence: 'A production Vercel application and public source demonstrate the evidence model, local-first boundary, explainable scoring, and regression-oriented verification. Practitioner adoption remains under evaluation.',
@@ -45,6 +51,8 @@ const projects = [
     demoLabel: 'PyPI package',
     source: 'https://github.com/atomicdjt/trajectory-fidelity-bridge',
     caseStudy: '/projects/agent-session-bridge',
+    image: imagePath('agent-session-bridge-pypi.png'),
+    imageAlt: 'Trajectory Fidelity Bridge package listing on PyPI',
     stack: ['Python', 'ATIF v1.7', 'OpenTelemetry', 'OpenInference'],
     summary: 'Provider-neutral Python reference implementation for normalizing coding-agent session records with explicit fidelity, privacy, and historical-projection boundaries.',
     evidence: 'Published package and public source document ATIF normalization, best-effort secret redaction, fidelity accounting, and the limits of historical observability. It does not claim native session rehydration or original runtime telemetry.',
@@ -59,11 +67,12 @@ const projects = [
     category: 'Systems simulation',
     demo: 'https://buildworld-ai-v01-improvements.vercel.app/',
     source: 'https://github.com/atomicdjt/buildworld-ai',
-    caseStudy: `${repoBase}/blob/main/projects/buildworld-ai/CASE_STUDY.md`,
-    image: imagePath('buildworld-ai-demo.gif'),
+    caseStudy: '/projects/buildworld-ai',
+    image: imagePath('buildworld-ai-studio.png'),
+    imageAlt: 'BuildWorld AI studio displaying an editable network model',
     stack: ['React', 'TypeScript', 'Simulation', 'Vercel'],
     summary: 'Visual graph-based simulation lab for complex systems, bottlenecks, cascade risk, reproducible experiments, SSI scoring, optimization suggestions, and reports.',
-    evidence: 'Most technically original flagship: deterministic engines, editable graph models, multi-seed analysis, local persistence, tests, architecture documentation, and a Vercel deployment.',
+    evidence: 'Repeat a simulation using the recorded model version, seed, and inputs. The source documents graph models, multi-seed analysis, and test coverage.',
     review: 'Technical flagship',
   },
   {
@@ -219,11 +228,12 @@ const projects = [
     category: 'Workflow product',
     demo: 'https://weavestudio-nine.vercel.app/',
     source: 'https://github.com/atomicdjt/weavestudio',
-    caseStudy: 'https://weavestudio-nine.vercel.app/acquire',
-    image: imagePath('weavestudio-demo.gif'),
+    caseStudy: '/projects/weavestudio',
+    image: imagePath('weavestudio-home.png'),
+    imageAlt: 'WeaveStudio home screen with options to start or open a workflow',
     stack: ['React', 'TypeScript', 'React Flow', 'Playwright', 'Vercel'],
     summary: 'Local-first visual workflow canvas for turning fragmented notes, transcripts, logs, and research inputs into structured, reviewable deliverables.',
-    evidence: 'Most complete product asset: consolidated default branch, browser and unit validation, portable exports, buyer transfer materials, and consent-gated OpenAI/Gemini BYOK assistance.',
+    evidence: 'The demo and source show review checkpoints, portable exports, and a browser-local workspace. Optional provider assistance requires the user’s own key.',
     review: 'Transfer-ready product',
   },
   {
@@ -299,30 +309,27 @@ const archiveProjects = projects.filter((project) => !technicalFlagships.include
 
 const externalProof = [
   {
-    eyebrow: 'Merged upstream contributions',
+    title: 'LanceDB',
+    text: 'Added native wheels for free-threaded CPython 3.15 while preserving the regular Python build. The hosted dry run validated four platform builds, and LanceDB credited the change in its December 1 beta release.',
+    links: [
+      ['LanceDB PR #4961', 'https://github.com/lancedb/lancedb/pull/4961'],
+      ['Beta release notes', 'https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0'],
+    ],
+  },
+  {
+    title: 'OpenClaw',
+    text: 'Fixed a Workboard dispatch bug where completed cards could hold live owner slots. A maintainer reproduced the failure, compared the fix against the base, and merged it.',
+    links: [['OpenClaw PR #187880', 'https://github.com/openclaw/openclaw/pull/187880']],
+  },
+  {
     title: 'Grid Dynamics Rosetta',
-    text: 'Scoped security, correctness, performance, and regression-coverage contributions were independently reviewed and merged upstream in PRs #299, #319, #320, and #322.',
-    links: [
-      ['Rosetta PR #299', 'https://github.com/griddynamics/rosetta/pull/299'],
-      ['Rosetta PR #319', 'https://github.com/griddynamics/rosetta/pull/319'],
-      ['Rosetta PR #320', 'https://github.com/griddynamics/rosetta/pull/320'],
-      ['Rosetta PR #322', 'https://github.com/griddynamics/rosetta/pull/322'],
-    ],
+    text: 'Removed repeated scanning from a Git command guard. Upstream review challenged behavioral equivalence and added regression requirements before merging the change.',
+    links: [['Rosetta PR #320', 'https://github.com/griddynamics/rosetta/pull/320']],
   },
   {
-    eyebrow: 'Merged upstream contribution',
-    title: 'super-productivity',
-    text: 'PR #9619 was merged upstream with a section-ordering fix that keeps visible task order aligned with existing move actions, with regression coverage across project and tag contexts.',
-    links: [['Read PR #9619', 'https://github.com/super-productivity/super-productivity/pull/9619']],
-  },
-  {
-    eyebrow: 'Published interoperability work',
-    title: 'Trajectory Fidelity Bridge',
-    text: 'A published Python package and technical article document ATIF normalization, fidelity accounting, redaction boundaries, and the distinction between portable history and native session resumption.',
-    links: [
-      ['Open package', 'https://pypi.org/project/atomicdjt-trajectory-fidelity-bridge/'],
-      ['Read technical article', 'https://github.com/atomicdjt/atomicdjt/blob/main/writing/from-claude-code-jsonl-to-atif-v1-7.md'],
-    ],
+    title: 'Super Productivity',
+    text: 'Fixed recurring tasks created through the local REST API with partial custom weekdays. The upstream change includes targeted regression coverage.',
+    links: [['Super Productivity PR #11273', 'https://github.com/super-productivity/super-productivity/pull/11273']],
   },
 ];
 
@@ -341,126 +348,112 @@ function App({ pathname = '/' }) {
     });
   }, [audience, query, status]);
 
-  if (pathname.replace(/\/+$/, '').replace(/\.html$/, '') === '/review') return <ReviewPath />;
+  const route = pathname.replace(/\/+$/, '').replace(/\.html$/, '');
+  if (route === '/review') return <ReviewPath />;
+  if (route === caseStudiesRoute) return <CaseStudies />;
 
   return (
     <div className="app-shell">
       <a className="skip-link" href="#main-content">Skip to portfolio content</a>
       <aside className="side-rail" aria-label="Portfolio navigation">
-        <a className="brand" href="/" aria-label="David Turner portfolio hub">
-          <span className="brand-mark">DT</span>
+        <a className="brand" href="/">
+          <span className="brand-mark" aria-hidden="true">DT</span>
           <span>
             <strong>David Turner</strong>
-            <small>Applied AI & Technical Operations</small>
+            <small>Applied AI &amp; Software Reliability</small>
           </span>
         </a>
-        <nav>
-          <a href="/review"><BriefcaseBusiness size={18} aria-hidden="true" /> Technical review</a>
-          <a href="#flagships"><BriefcaseBusiness size={18} aria-hidden="true" /> Flagship work</a>
-          <a href="#external-proof"><Sparkles size={18} aria-hidden="true" /> External proof</a>
-          <a href="#capabilities"><BookOpen size={18} aria-hidden="true" /> How I work</a>
-          <a href="#projects"><Layers3 size={18} aria-hidden="true" /> More projects</a>
+        <nav aria-label="Portfolio sections">
+          <a href="#external-proof"><Sparkles size={18} aria-hidden="true" /> Open-source contributions</a>
+          <a href="#flagships"><BriefcaseBusiness size={18} aria-hidden="true" /> Featured projects</a>
+          <a href="#case-studies"><BookOpen size={18} aria-hidden="true" /> Case studies</a>
+          <a href="#projects"><Layers3 size={18} aria-hidden="true" /> Project catalog</a>
+          <a href="#contact"><FileText size={18} aria-hidden="true" /> Contact &amp; résumé</a>
           <a href={repoBase} onClick={() => trackGithubClicked({ destination_type: 'portfolio_repository', surface: 'side_rail' })}><Code2 size={18} aria-hidden="true" /> GitHub repo</a>
         </nav>
-        <div className="rail-panel">
-          <span>Deployment policy</span>
-          <strong>Vercel only</strong>
-          <p>Only Vercel-hosted products are labeled live. Other source-backed applications remain reviewable through code and case studies until their Vercel projects are created.</p>
-        </div>
       </aside>
 
       <main id="main-content" tabIndex={-1}>
         <header className="topbar hero">
           <div className="hero-copy">
-            <h1>I turn ambiguous workflows into reviewable, local-first software.</h1>
-            <p>Applied AI and technical operations work for teams that need clearer processes, human review checkpoints, and defensible handoffs.</p>
+            <h1>Applied AI Systems &amp; Software Reliability</h1>
+            <p>I build agent tooling and reviewable workflows, investigate software failures, and turn fixes into testable changes.</p>
             <div className="topbar-actions" aria-label="Primary portfolio actions">
-              <a className="button primary" href="/review" onClick={() => trackCtaClicked({ cta_name: 'review_work', destination_type: 'technical_review', surface: 'home' })}>
-                Review the work <ArrowRight size={17} aria-hidden="true" />
+              <a className="button primary" href="#external-proof" onClick={() => trackCtaClicked({ cta_name: 'review_work', destination_type: 'upstream_contributions', surface: 'home' })}>
+                See upstream work <ArrowRight size={17} aria-hidden="true" />
               </a>
-              <a className="button secondary" href="#projects" onClick={() => trackCtaClicked({ cta_name: 'open_portfolio', destination_type: 'project_archive', surface: 'home' })}>
-                <Layers3 size={17} aria-hidden="true" /> Open portfolio
-              </a>
+              <a className="button secondary" href="#contact"><FileText size={17} aria-hidden="true" /> Contact &amp; résumé</a>
             </div>
           </div>
-          <WorkflowPreview />
+          <aside className="hero-evidence" aria-labelledby="hero-evidence-title">
+            <p>Merged upstream · LanceDB</p>
+            <h2 id="hero-evidence-title">Free-threaded Python wheels on four targets</h2>
+            <ul className="platform-list" aria-label="Targets validated in the release-wheel dry run">
+              <li>Linux x86-64</li><li>Linux ARM64</li><li>macOS ARM64</li><li>Windows x64</li>
+            </ul>
+            <a href={caseStudiesRoute + '#lancedb'}>Read the LanceDB case study <ArrowUpRight size={16} aria-hidden="true" /></a>
+          </aside>
         </header>
-
-        <section className="review-intro" aria-label="Portfolio review guidance">
-          <p><strong>Start with the four core technical flagships below.</strong> Employer, buyer, and research paths remain separate because they answer different questions; none implies customer, revenue, or compliance claims.</p>
-          <div className="topbar-actions">
-            <a className="button secondary" href={repoBase} onClick={() => trackGithubClicked({ destination_type: 'portfolio_repository', surface: 'home' })}><Code2 size={17} aria-hidden="true" /> View GitHub</a>
-            <a className="button primary" href={`${repoBase}/blob/main/docs/recruiter-quick-review.md`}><FileText size={17} aria-hidden="true" /> Recruiter guide</a>
-          </div>
-        </section>
-
-        <section id="flagships" className="quick-review flagship-section" aria-labelledby="technical-title">
-          <div className="section-title">
-            <div>
-              <span>Core technical flagships</span>
-              <h2 id="technical-title">Four projects for evidence, interoperability, systems reasoning, and workflow delivery</h2>
-            </div>
-            <a href="/review">
-              Technical review path <ArrowUpRight size={15} aria-hidden="true" />
-            </a>
-          </div>
-          <p>These are the primary technical projects. Their ordering is a review sequence, not a claim that one project is universally stronger or more validated than another.</p>
-          <div className="featured-grid flagship-grid">
-            {technicalFlagships.map((project) => <ProjectCard key={project.name} project={project} />)}
-          </div>
-        </section>
 
         <section id="external-proof" className="external-proof" aria-labelledby="proof-title">
           <div className="section-title">
-            <div>
-              <span>External / open-source proof</span>
-              <h2 id="proof-title">Work that has been read, challenged, and accepted outside this portfolio</h2>
-            </div>
-            <a href={`${repoBase}/blob/main/docs/discovery/external-corroboration.md`}>Evidence record <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <h2 id="proof-title">Selected upstream contributions</h2>
+            <a href={profile + '/atomicdjt/blob/main/writing/external-validation-upstream-review.md'}>Contribution record <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
-          <p className="section-lede">The strongest external signals here are narrow and specific: merged upstream contributions and a published interoperability implementation. They do not imply customers, revenue, broad adoption, or endorsement beyond the linked evidence.</p>
           <div className="proof-grid">
             {externalProof.map((item) => <ProofCard key={item.title} item={item} />)}
           </div>
         </section>
 
-        <section id="capabilities" className="technical-depth" aria-labelledby="capabilities-title">
+        <section id="flagships" className="quick-review flagship-section" aria-labelledby="technical-title">
           <div className="section-title">
-            <div>
-              <span>Working method</span>
-              <h2 id="capabilities-title">Useful software begins with explicit boundaries.</h2>
-            </div>
+            <h2 id="technical-title">Featured projects</h2>
+            <a href="/review">Five-minute technical review <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
+          <div className="featured-grid flagship-grid">
+            {technicalFlagships.map((project) => <ProjectCard key={project.name} project={project} />)}
+          </div>
+        </section>
+
+        <section id="case-studies" className="case-study-section" aria-labelledby="case-study-title">
+          <div className="section-title">
+            <h2 id="case-study-title">Engineering case studies</h2>
+            <a href={caseStudiesRoute}>Read all five case studies <ArrowUpRight size={15} aria-hidden="true" /></a>
+          </div>
+          <CaseStudyLinks />
+        </section>
+
+        <section id="capabilities" className="technical-depth" aria-labelledby="capabilities-title">
+          <div className="section-title"><h2 id="capabilities-title">Technical capabilities</h2></div>
           <div className="depth-grid">
-            <DepthLink icon={<ShieldCheck size={19} aria-hidden="true" />} title="Make evidence inspectable" text="Trace source material, transformations, counterevidence, and decisions so a reviewer can challenge the result." href={`${repoBase}/blob/main/docs/verification.md`} />
-            <DepthLink icon={<Network size={19} aria-hidden="true" />} title="Keep humans in the loop" text="Use local-first storage, explicit review checkpoints, and conservative claims where automation or AI assistance is involved." href={`${repoBase}/blob/main/docs/EMPLOYER_OVERVIEW.md`} />
-            <DepthLink icon={<Code2 size={19} aria-hidden="true" />} title="Ship the proof with the product" text="Pair implementation with tests, source authority, deployment checks, technical writing, and a clear handoff path." href={`${repoBase}/blob/main/docs/PROJECT_INDEX.md`} />
+            <DepthLink icon={<Network size={19} aria-hidden="true" />} title="AI interoperability and evaluation" text="Normalize agent traces and document what survives conversion, with schema checks and inspectable fidelity reports." href={caseStudiesRoute + '#trajectory-fidelity-bridge'} />
+            <DepthLink icon={<ShieldCheck size={19} aria-hidden="true" />} title="Failure analysis and verification" text="Reproduce state and recovery failures, write targeted regressions, and verify native build artifacts." href={caseStudiesRoute + '#lancedb'} />
+            <DepthLink icon={<Code2 size={19} aria-hidden="true" />} title="Workflow implementation" text="Build browser-local review workflows with traceable evidence, human checkpoints, and portable exports." href={caseStudiesRoute + '#validation-ledger'} />
           </div>
         </section>
 
         <section id="projects" className="project-browser archive-section" aria-labelledby="projects-title">
           <div className="section-title browser-title">
             <div>
-              <span>More projects</span>
-              <h2 id="projects-title">The complete catalog, kept available without competing with the flagships</h2>
+              <h2 id="projects-title">Project catalog</h2>
             </div>
             <p className="archive-count">{archiveProjects.length} supporting projects</p>
           </div>
-          <div className="filters archive-controls">
-            <label className="search-field">
-              <Search size={16} aria-hidden="true" />
-              <span className="sr-only">Search projects</span>
-              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search projects" />
-            </label>
-            <select value={audience} onChange={(event) => setAudience(event.target.value)} aria-label="Filter by audience">
-              <option>All</option><option>Employer</option><option>Technical</option><option>Commercial</option><option>Supplemental</option>
-            </select>
-            <select value={status} onChange={(event) => setStatus(event.target.value)} aria-label="Filter by status">
-              <option>All</option><option>Live</option><option>Published</option><option>Local</option><option>Commercial</option><option>Acquisition Asset</option>
-            </select>
-          </div>
           <details className="archive-details">
             <summary>Open the searchable project archive</summary>
+            <div className="filters archive-controls">
+              <label className="search-field">
+                <Search size={16} aria-hidden="true" />
+                <span className="sr-only">Search projects</span>
+                <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search projects" />
+              </label>
+              <select value={audience} onChange={(event) => setAudience(event.target.value)} aria-label="Filter by audience">
+                <option>All</option><option>Employer</option><option>Technical</option><option>Commercial</option><option>Supplemental</option>
+              </select>
+              <select value={status} onChange={(event) => setStatus(event.target.value)} aria-label="Filter by status">
+                <option>All</option><option>Live</option><option>Published</option><option>Local</option><option>Commercial</option><option>Acquisition Asset</option>
+              </select>
+            </div>
             <p className="filter-summary" role="status" aria-live="polite">Showing {filteredProjects.length} of {archiveProjects.length} projects.</p>
             <div className="table-wrap">
             <table>
@@ -517,16 +510,44 @@ function App({ pathname = '/' }) {
   );
 }
 
-function WorkflowPreview() {
-  const steps = ['Intake', 'Structure', 'Validate', 'Review', 'Export'];
+function CaseStudyLinks() {
   return (
-    <div className="workflow-preview" aria-label="A reviewable workflow moves from intake through structure, validation, review, and export.">
-      <Network size={22} aria-hidden="true" />
-      <div className="workflow-nodes">
-        {steps.map((step, index) => <span key={step} className={index === 3 ? 'workflow-node active' : 'workflow-node'}>{step}</span>)}
-      </div>
-      <small>Human review remains explicit before output is used.</small>
-    </div>
+    <ul className="case-study-links">
+      {caseStudies.map((study) => (
+        <li key={study.id}>
+          <a href={caseStudiesRoute + '#' + study.id}>
+            <span><strong>{study.name}</strong><span>{study.summary}</span></span>
+            <ArrowUpRight size={17} aria-hidden="true" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function CaseStudies() {
+  return (
+    <main className="review-page case-studies-page" id="main-content">
+      <a className="review-back" href="/#case-studies">← Portfolio hub</a>
+      <header className="review-hero">
+        <h1>Engineering case studies</h1>
+        <p>Five investigations and implementations, with the decisions, validation evidence, and limits behind each.</p>
+      </header>
+      <nav aria-label="Jump to a case study"><CaseStudyLinks /></nav>
+      {caseStudies.map((study) => (
+        <article key={study.id} id={study.id} className="study-detail" aria-labelledby={study.id + '-title'}>
+          <header>
+            <p>{study.name}</p>
+            <h2 id={study.id + '-title'}>{study.title}</h2>
+          </header>
+          {study.sections.map(([heading, body]) => <section key={heading}><h3>{heading}</h3><p>{body}</p></section>)}
+          <ul className="study-sources" aria-label={study.name + ' sources'}>
+            {study.links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}
+          </ul>
+        </article>
+      ))}
+      <p className="study-disclosure">AI tools supported research, implementation, testing, and drafting. David Turner directed the work and is responsible for the published changes and claims. Reviewer and hosted CI results are identified where the primary records support them.</p>
+    </main>
   );
 }
 
@@ -536,6 +557,7 @@ function ReviewPath() {
       <a className="review-back" href="/">← Portfolio hub</a>
       <header className="review-hero">
         <h1>A five-minute technical proof review.</h1>
+        <p><a href={caseStudiesRoute + '#lancedb'}>Start with the LanceDB release-engineering case</a> or <a href={caseStudiesRoute}>browse all engineering case studies</a>.</p>
         <p>Four core technical projects show evidence-to-decision workflows, agent-trace interoperability, systems reasoning, and reviewable delivery. Review each in order, then inspect the source and validation evidence that matters to you.</p>
       </header>
       <ol className="review-steps">
@@ -547,7 +569,7 @@ function ReviewPath() {
               <h2>{project.publicName}</h2>
               <p>{project.evidence}</p>
               <div className="card-actions">
-              {project.demo ? <ProjectLink project={project} surface="review_path" kind="demo" href={project.demo}>Open live demo</ProjectLink> : null}
+              {project.demo ? <ProjectLink project={project} surface="review_path" kind="demo" href={project.demo}>{project.demoLabel || 'Open live demo'}</ProjectLink> : null}
               {project.source ? <ProjectLink project={project} surface="review_path" kind="source" href={project.source}>Inspect source</ProjectLink> : null}
               {project.caseStudy ? <ProjectLink project={project} surface="review_path" kind="case_study" href={`/projects/${project.name}`}>Read case study</ProjectLink> : null}
               </div>
@@ -577,7 +599,7 @@ function ProjectCard({ project }) {
         <div className="card-actions">
           {project.demo ? <ProjectLink project={project} surface="flagship_card" kind="demo" href={project.demo}>{project.demoLabel || 'Vercel demo'}</ProjectLink> : null}
           {project.source ? <ProjectLink project={project} surface="flagship_card" kind="source" href={project.source}>Source</ProjectLink> : null}
-          {project.caseStudy ? <ProjectLink project={project} surface="flagship_card" kind="case_study" href={project.caseStudy}>{project.audience === 'Commercial' ? 'Product details' : project.audience === 'Technical' ? 'Canonical page' : 'Case study'}</ProjectLink> : null}
+          {project.caseStudy ? <ProjectLink project={project} surface="flagship_card" kind="case_study" href={project.caseStudy}>{project.caseStudy.startsWith('/projects/') ? 'Project details' : 'Case study'}</ProjectLink> : null}
         </div>
       </div>
     </article>
@@ -586,16 +608,30 @@ function ProjectCard({ project }) {
 
 function ProjectThumb({ project, large = false }) {
   const [imageFailed, setImageFailed] = useState(false);
-  if (project.image && !imageFailed) return <img className={large ? 'project-thumb large' : 'project-thumb'} src={project.image} alt={`${project.publicName} screenshot`} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />;
+  if (project.image && !imageFailed) return <img className={large ? 'project-thumb large' : 'project-thumb'} src={project.image} alt={project.imageAlt || `${project.publicName} screenshot`} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />;
   return <div className={large ? 'project-thumb large generated-thumb' : 'project-thumb generated-thumb'} aria-hidden="true"><span>{project.publicName.split(' ').map((word) => word[0]).join('').slice(0, 3)}</span><small>{project.category}</small></div>;
 }
 
 function ProofCard({ item }) {
-  return <article className="proof-card"><span>{item.eyebrow}</span><h3>{item.title}</h3><p>{item.text}</p><div className="card-actions">{item.links.map(([label, href]) => <ExternalLink key={href} href={href}>{label}</ExternalLink>)}</div></article>;
+  return <article className="proof-card"><h3>{item.title}</h3><p>{item.text}</p><div className="card-actions">{item.links.map(([label, href]) => <ExternalLink key={href} href={href}>{label}</ExternalLink>)}</div></article>;
 }
 
 function SiteFooter() {
-  return <footer className="site-footer"><div><span className="footer-eyebrow">Canonical project navigation</span><h2>Keep exploring the work</h2><p>Start with a flagship page for technical context, then inspect the executable product and authoritative source linked from that page.</p></div><nav aria-label="Canonical flagship projects"><a href="/projects/validation-ledger">Validation Ledger</a><a href="/projects/agent-session-bridge">Trajectory Fidelity Bridge</a><a href="/projects/buildworld-ai">BuildWorld AI</a><a href="/projects/weavestudio">WeaveStudio</a></nav><small>Built by David Turner. Claims are limited to documented implementation, testing, publication, deployment, and linked external evidence.</small></footer>;
+  return (
+    <footer id="contact" className="site-footer" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Work with me</h2>
+        <p>Open to remote employment, technical contracts, and collaborations in applied AI, software reliability, and workflow implementation.</p>
+      </div>
+      <nav aria-label="Professional contact links">
+        <a href={contact}>Email</a>
+        <a href={linkedIn}>LinkedIn</a>
+        <a href={profile}>GitHub profile</a>
+        <a href="/David-Turner-Resume.pdf" download>Download résumé (PDF)</a>
+      </nav>
+      <small>AI tools assist with research, implementation, tests, and drafting. I direct the work and take responsibility for what I publish.</small>
+    </footer>
+  );
 }
 
 function StatusChip({ status }) {

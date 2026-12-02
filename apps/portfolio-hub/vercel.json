@@ -19,6 +19,14 @@
       "destination": "/review.html"
     },
     {
+      "source": "/case-studies",
+      "destination": "/case-studies.html"
+    },
+    {
+      "source": "/case-studies/",
+      "destination": "/case-studies.html"
+    },
+    {
       "source": "/projects/validation-ledger",
       "destination": "/projects/validation-ledger.html"
     },
