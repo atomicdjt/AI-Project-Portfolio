@@ -51,8 +51,9 @@ const projects = [
     demoLabel: 'PyPI package',
     source: 'https://github.com/atomicdjt/trajectory-fidelity-bridge',
     caseStudy: '/projects/agent-session-bridge',
-    image: imagePath('agent-session-bridge-pypi.png'),
-    imageAlt: 'Trajectory Fidelity Bridge package listing on PyPI',
+    image: imagePath('trajectory-fidelity-bridge-header.svg'),
+    imageAlt: 'Trajectory Fidelity Bridge banner showing ATIF v1.7, Python 3.11+, and explicit fidelity reporting',
+    imageFit: 'contain',
     stack: ['Python', 'ATIF v1.7', 'OpenTelemetry', 'OpenInference'],
     summary: 'Provider-neutral Python reference implementation for normalizing coding-agent session records with explicit fidelity, privacy, and historical-projection boundaries.',
     evidence: 'Published package and public source document ATIF normalization, best-effort secret redaction, fidelity accounting, and the limits of historical observability. It does not claim native session rehydration or original runtime telemetry.',
@@ -608,7 +609,8 @@ function ProjectCard({ project }) {
 
 function ProjectThumb({ project, large = false }) {
   const [imageFailed, setImageFailed] = useState(false);
-  if (project.image && !imageFailed) return <img className={large ? 'project-thumb large' : 'project-thumb'} src={project.image} alt={project.imageAlt || `${project.publicName} screenshot`} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />;
+  const imageClass = `project-thumb${large ? ' large' : ''}${project.imageFit === 'contain' ? ' project-thumb--contain' : ''}`;
+  if (project.image && !imageFailed) return <img className={imageClass} src={project.image} alt={project.imageAlt || `${project.publicName} screenshot`} loading="lazy" decoding="async" onError={() => setImageFailed(true)} />;
   return <div className={large ? 'project-thumb large generated-thumb' : 'project-thumb generated-thumb'} aria-hidden="true"><span>{project.publicName.split(' ').map((word) => word[0]).join('').slice(0, 3)}</span><small>{project.category}</small></div>;
 }
 

@@ -368,6 +368,11 @@ main {
   border-radius: 0;
 }
 
+.project-thumb.large.project-thumb--contain {
+  object-fit: contain;
+  background: #050a12;
+}
+
 .generated-thumb {
   display: grid;
   align-content: center;
