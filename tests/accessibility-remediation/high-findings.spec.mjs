@@ -24,6 +24,7 @@ async function computedFocusIndicator(locator) {
 
 test('A11Y-01 Portfolio Hub project-browser controls expose a visible focus indicator', async ({ page }) => {
   await page.goto(urls.portfolio)
+  await page.getByText('Open the searchable project archive', { exact: true }).click()
   const controls = [
     page.locator('.search-field input'),
     page.locator('.filters select').nth(0),
