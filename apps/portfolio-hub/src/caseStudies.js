@@ -85,8 +85,24 @@ export const caseStudies = [
       ['Related engineering proof notes', 'https://github.com/atomicdjt/atomicdjt/blob/main/writing/engineering-proof-cases.md'],
     ],
   },
+  {
+    id: 'verovo',
+    name: 'Verovo (formerly AgentMeasure)',
+    title: 'Keeping provider observations separate from inference',
+    summary: 'External review and a synthetic conformance fixture for agent telemetry.',
+    sections: [
+      ['Problem', 'A provider can report a count even when a client trace cannot identify the exact records behind it. Treating the count as evidence of what the model consumed overstates what the trace can establish.'],
+      ['Engineering approach', 'I contributed external reviewer input on the provider-inference boundary and supplied a synthetic fixture. The fixture gives a provider-reported count two plausible source records: a measured counter and a replayed cache record. A reviewer can inspect the count while leaving the aggregation source unresolved.'],
+      ['Verification', 'The upstream rationale names my reviewer contribution. The fixture README attributes the synthetic input and gives readers the expected evidence boundary to inspect.'],
+      ['Outcome and scope', 'The incorporated work covers this inference boundary and fixture. The case supports a narrow conformance exercise under synthetic ambiguity. Claims about model behavior require separate provider evidence.'],
+    ],
+    links: [
+      ['Upstream design rationale and reviewer attribution', 'https://github.com/roy-tong/Verovo/blob/main/design-rationale/DR-005-evidence-calibrated-consumption-claims.md'],
+      ['Attributed conformance fixture', 'https://github.com/roy-tong/Verovo/tree/main/conformance/evidence/inference-boundary-aggregation-replay'],
+    ],
+  },
 ];
 
 export const caseStudiesRoute = '/case-studies';
 export const caseStudiesTitle = 'Engineering Case Studies | David Turner';
-export const caseStudiesDescription = 'Five engineering case studies covering wheel releases, agent scheduling, trace interoperability, evidence review, and safe retry decisions.';
+export const caseStudiesDescription = 'Engineering case studies on wheel releases, scheduling, trace interoperability, evidence review, safe retries, and limits of provider telemetry.';

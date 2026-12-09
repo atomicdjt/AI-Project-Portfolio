@@ -56,12 +56,12 @@ test('existing static flagship documents survive the build', async () => {
   }
 });
 
-test('case studies have canonical metadata, five deep links, and upstream sources', async () => {
+test('case studies have canonical metadata, deep links, and upstream sources', async () => {
   const html = await read('../dist/case-studies.html');
   assert.match(html, /<h1>Engineering case studies<\/h1>/);
   assert.match(html, /<title>Engineering Case Studies \| David Turner<\/title>/);
   assert.ok(html.includes('<link rel="canonical" href="' + origin + '/case-studies"'));
-  for (const id of ['lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture']) {
+  for (const id of ['lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture', 'verovo']) {
     assert.ok(html.includes('id="' + id + '"'), 'missing article ' + id);
     assert.ok(html.includes('href="/case-studies#' + id + '"'), 'missing navigation to ' + id);
   }

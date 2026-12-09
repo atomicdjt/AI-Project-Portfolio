@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "dask/dask/pull/12742",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/dask/dask/pull/12742",
+      "title": "Preserve integer divisions when reading SQL",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "name": "Dask",
+      "limitation": "The Read the Docs check reported failure on the checked head. The build failure cause remains to be investigated.",
+      "evidence": [
+        [
+          "Upstream check status",
+          "https://github.com/dask/dask/pull/12742/checks"
+        ]
+      ]
+    },
+    {
+      "id": "lancedb/lancedb/pull/4961",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/lancedb/lancedb/pull/4961",
+      "title": "feat(python): add free-threaded CPython 3.15 wheel support",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-11-30T13:07:25Z",
+      "name": "LanceDB",
+      "summary": "Added wheels for free-threaded CPython 3.15 alongside the standard stable-ABI build.",
+      "validation": "A hosted dry run passed build, ABI, and metadata checks on four platform targets.",
+      "limitation": "The run skipped artifact upload and publication. The beta release notes separately credit the change.",
+      "evidence": [
+        [
+          "Hosted wheel dry run",
+          "https://github.com/lancedb/lancedb/actions/runs/45604732052"
+        ],
+        [
+          "Beta release notes",
+          "https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0"
+        ]
+      ],
+      "releaseCredit": "v0.43.0-beta.0",
+      "featured": 1
+    },
+    {
+      "id": "scikit-learn/scikit-learn/pull/35380",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/scikit-learn/scikit-learn/pull/35380",
+      "title": "ENH Add sparse input support to histogram gradient boosting",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "name": "scikit-learn",
+      "review": "review-required"
+    },
+    {
+      "id": "bitwarden/clients/pull/24289",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/bitwarden/clients/pull/24289",
+      "title": "[PM-46029] Fix stale cipher list after sync",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "name": "Bitwarden",
+      "review": "review-required"
+    },
+    {
+      "id": "home-assistant/frontend/pull/55484",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/home-assistant/frontend/pull/55484",
+      "title": "Fix accessibility in entity and device pickers",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "name": "Home Assistant",
+      "review": "changes-requested",
+      "limitation": "Maintainer review still requests changes. Local screen-reader testing has limited scope."
+    },
+    {
+      "id": "super-productivity/super-productivity/pull/11273",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/super-productivity/super-productivity/pull/11273",
+      "title": "fix(repeat): honor partial custom weekdays in the local REST API",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-11-05T19:19:39Z",
+      "name": "Super Productivity",
+      "summary": "Fixed recurring tasks created through the local REST API with partial custom weekdays.",
+      "validation": "The merged change includes focused regression coverage.",
+      "featured": 4
+    },
+    {
+      "id": "openclaw/openclaw/pull/187880",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/openclaw/openclaw/pull/187880",
+      "title": "fix(workboard): release owner slots held by completed legacy executions",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-29T22:00:17Z",
+      "name": "OpenClaw",
+      "summary": "Fixed Workboard dispatch when completed cards kept historical executions that held live owner slots.",
+      "validation": "A maintainer reproduced the failure and verified the fix against the base before merging.",
+      "limitation": "The comparison covers the reproduced scheduling failure.",
+      "evidence": [
+        [
+          "Maintainer comparison",
+          "https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833"
+        ]
+      ],
+      "featured": 2
+    },
+    {
+      "id": "griddynamics/rosetta/pull/379",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/379",
+      "title": "fix(cli): fail parsing when documents time out",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-29T19:36:25Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/378",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/378",
+      "title": "fix(curiocity): reject duplicate case agent IDs",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-29T19:36:12Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/377",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/377",
+      "title": "fix(plugins): reject empty domain input before cleanup",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-29T19:36:16Z"
+    },
+    {
+      "id": "tateparker/openworldrpgunreal/pull/253",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/TateParker/OpenWorldRPGUnreal/pull/253",
+      "title": "Publish issue 248 asset verification manifest",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-21T03:45:00Z"
+    },
+    {
+      "id": "tateparker/openworldrpgunreal/pull/252",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/TateParker/OpenWorldRPGUnreal/pull/252",
+      "title": "Expand RPGTestingLevel combat and movement course",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-21T03:36:08Z"
+    },
+    {
+      "id": "super-productivity/super-productivity/pull/10126",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/super-productivity/super-productivity/pull/10126",
+      "title": "fix(schedule): stop day panel from snapping back to current time",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-09-25T10:05:32Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/359",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/359",
+      "title": "fix(cli): detect equal-size binary changes during publish",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-10-19T15:39:16Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/339",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/339",
+      "title": "fix(hooks): restrict MultiEdit AI-reviewed marker source",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-09-29T21:58:29Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/338",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/338",
+      "title": "fix(curiocity): add command evaluator timeout",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-09-29T22:00:15Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/335",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/335",
+      "title": "fix(curiocity): fail all-skipped runs as no runnable trials",
+      "status": "closed-unmerged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/322",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/322",
+      "title": "test(cli): cover dataset name resolution branches",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-08-24T18:23:56Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/320",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/320",
+      "title": "fix(hooks): avoid quadratic git branch delete matching",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-08-24T14:57:07Z",
+      "name": "Grid Dynamics Rosetta",
+      "summary": "Removed repeated scanning from a Git command guard and added review-requested regression cases.",
+      "validation": "Upstream review independently compared behavior and scaling before approving the final change.",
+      "limitation": "The review establishes behavior for the matcher and tested inputs.",
+      "featured": 3
+    },
+    {
+      "id": "griddynamics/rosetta/pull/319",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/319",
+      "title": "fix(mcp): remove dead team authorization and harden dataset lookup",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-08-24T18:51:11Z"
+    },
+    {
+      "id": "mylofi/localfirstweb.dev/pull/102",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/mylofi/localfirstweb.dev/pull/102",
+      "title": "Add Validation Ledger to local-first examples",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata"
+    },
+    {
+      "id": "openclaw/openclaw/pull/125740",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/openclaw/openclaw/pull/125740",
+      "title": "fix(skills): preserve routing descriptions on workshop updates",
+      "status": "closed-unmerged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata"
+    },
+    {
+      "id": "yatsyk/awesome-byok-apps/pull/12",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/yatsyk/awesome-byok-apps/pull/12",
+      "title": "Add WeaveStudio",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata"
+    },
+    {
+      "id": "zihangdong/awesome-browser-based-tools/pull/7",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/ZihangDong/awesome-browser-based-tools/pull/7",
+      "title": "Add WeaveStudio",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata"
+    },
+    {
+      "id": "super-productivity/super-productivity/pull/9619",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/super-productivity/super-productivity/pull/9619",
+      "title": "fix(sections): keep section task order in sync #9574",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-08-21T17:49:28Z"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/299",
+      "kind": "pull-request",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/299",
+      "title": "fix(hooks): detect git branch force-delete flag variants",
+      "status": "merged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub pull request metadata",
+      "mergedAt": "2026-08-19T11:00:33Z"
+    },
+    {
+      "id": "tateparker/openworldrpgunreal/issues/248",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/TateParker/OpenWorldRPGUnreal/issues/248",
+      "title": "[Combat] Wire Fab fantasy sword and hit effects into the test level",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "eli-chandler/atif-lens/issues/2",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/Eli-Chandler/atif-lens/issues/2",
+      "title": "Independent check of a synthetic ATIF fixture",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "waldekmastykarz/atifact/issues/21",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/waldekmastykarz/atifact/issues/21",
+      "title": "Claude JSONL interoperability: delayed tool results and adjacent user text",
+      "status": "closed",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "eddiechu888/agent-trajectory-store/issues/1",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/eddiechu888/agent-trajectory-store/issues/1",
+      "title": "Interoperability check: shared synthetic Claude → ATIF fixture",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "jinngimk-lang/agentci/issues/121",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/jinngimk-lang/agentci/issues/121",
+      "title": "Trajectory/resource breaker corpus: CrewAI #6414 pre-dispatch loop guard",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "alexanderop/awesome-local-first/issues/68",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/alexanderop/awesome-local-first/issues/68",
+      "title": "Suggestion: WeaveStudio — local-first visual workflow canvas",
+      "status": "open",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "GitHub issue search record"
+    },
+    {
+      "id": "crewaiinc/crewai/issues/6414",
+      "kind": "collaboration",
+      "visibility": "public",
+      "url": "https://github.com/crewAIInc/crewAI/issues/6414",
+      "title": "CrewAI recovery-boundary fixture and discussion",
+      "status": "discussion",
+      "summary": "Public discussion and a separately maintained synthetic fixture.",
+      "limitation": "Tested SQLite and simulated provider behavior covers bounded recovery scenarios.",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "Upstream discussion and profile evidence cross-reference"
+    },
+    {
+      "id": "griddynamics/rosetta/pull/397",
+      "kind": "collaboration",
+      "visibility": "public",
+      "url": "https://github.com/griddynamics/rosetta/pull/397",
+      "title": "Rosetta publish failure handling",
+      "status": "discussion",
+      "summary": "Scope and versioning input in a PR authored by another contributor.",
+      "limitation": "Contribution scope is discussion.",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "Upstream discussion and profile evidence cross-reference"
+    },
+    {
+      "id": "lancedb/lancedb/issues/4641",
+      "kind": "collaboration",
+      "visibility": "public",
+      "url": "https://github.com/lancedb/lancedb/issues/4641",
+      "title": "LanceDB free-threaded Python discussion",
+      "status": "discussion",
+      "summary": "Upstream discussion associated with the wheel contribution.",
+      "limitation": "The authored implementation has its own pull request record.",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "Upstream discussion and profile evidence cross-reference"
+    },
+    {
+      "id": "roy-tong/verovo/dr-005",
+      "kind": "collaboration",
+      "visibility": "public",
+      "url": "https://github.com/roy-tong/Verovo/blob/main/design-rationale/DR-005-evidence-calibrated-consumption-claims.md",
+      "title": "Verovo (formerly AgentMeasure) DR-005 reviewer and fixture attribution",
+      "status": "acknowledged",
+      "verifiedOn": "2026-12-09",
+      "confidence": "upstream-record",
+      "method": "Upstream design rationale and fixture attribution checked directly",
+      "summary": "Credited for external reviewer input on the provider-inference boundary and for a synthetic conformance fixture.",
+      "limitation": "The attribution covers reviewer input and the contributed fixture.",
+      "evidence": [
+        [
+          "Attributed fixture",
+          "https://github.com/roy-tong/Verovo/tree/main/conformance/evidence/inference-boundary-aggregation-replay"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/trajectory-fidelity-bridge",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/trajectory-fidelity-bridge",
+      "title": "Trajectory Fidelity Bridge",
+      "status": "released",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository and GitHub release metadata",
+      "summary": "Converts supported coding-agent traces to ATIF and reports conversion loss.",
+      "limitation": "Coverage applies to supported transcript formats and fixtures.",
+      "evidence": [
+        [
+          "GitHub release v0.5.1",
+          "https://github.com/atomicdjt/trajectory-fidelity-bridge/releases/tag/v0.5.1"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/validation-ledger",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/validation-ledger",
+      "title": "Validation Ledger",
+      "status": "released",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository and GitHub release metadata",
+      "summary": "Links sources, claims, counterevidence, and decisions in a browser-local workspace.",
+      "limitation": "A public deployment and release establish availability. Practitioner adoption has separate evidence requirements.",
+      "evidence": [
+        [
+          "GitHub release v1.0.2",
+          "https://github.com/atomicdjt/validation-ledger/releases/tag/v1.0.2"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/weavestudio",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/weavestudio",
+      "title": "WeaveStudio",
+      "status": "released",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository and GitHub release metadata",
+      "summary": "Visual workflow canvas with review checkpoints and exportable deliverables.",
+      "limitation": "Source is provided under a proprietary license. Release packaging and a public demo establish availability.",
+      "evidence": [
+        [
+          "GitHub release v1.0.0",
+          "https://github.com/atomicdjt/weavestudio/releases/tag/v1.0.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/buildworld-ai",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/buildworld-ai",
+      "title": "BuildWorld AI",
+      "status": "released",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository and GitHub release metadata",
+      "summary": "Seeded graph simulator with reproducible inputs and snapshots.",
+      "limitation": "Domain models are educational heuristics.",
+      "evidence": [
+        [
+          "GitHub release v0.1.0",
+          "https://github.com/atomicdjt/buildworld-ai/releases/tag/v0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/cosmic-atlas-scientific",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/cosmic-atlas-scientific",
+      "title": "Cosmic Atlas Scientific",
+      "status": "released",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository and GitHub release metadata",
+      "summary": "Scientific visualization with versioned artifacts and documented data.",
+      "limitation": "Release availability does not establish scientific validation across all datasets.",
+      "evidence": [
+        [
+          "GitHub release v5.1.0",
+          "https://github.com/atomicdjt/cosmic-atlas-scientific/releases/tag/v5.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/crewai-stripe-recovery-fixture",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/crewai-stripe-recovery-fixture",
+      "title": "CrewAI Stripe Recovery Fixture",
+      "status": "validated-prototype",
+      "verifiedOn": "2026-12-09",
+      "confidence": "repository-record",
+      "method": "Public repository, merged fixture change, and documented validation",
+      "summary": "Python and SQLite fault-injection fixture for ambiguous provider responses.",
+      "limitation": "Validation covers the local provider double and bounded recovery cases.",
+      "evidence": [
+        [
+          "Merged recovery test changes",
+          "https://github.com/atomicdjt/crewai-stripe-recovery-fixture/pull/1"
+        ]
+      ]
+    }
+  ]
+}

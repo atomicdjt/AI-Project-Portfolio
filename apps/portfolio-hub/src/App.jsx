@@ -15,6 +15,7 @@ import { useMemo, useState } from 'react';
 import { trackCtaClicked, trackDemoStarted, trackGithubClicked, trackProjectViewed } from './analytics.js';
 
 import { caseStudies, caseStudiesRoute } from './caseStudies.js';
+import { featuredContributions } from './professionalEvidence.js';
 
 const profile = 'https://github.com/atomicdjt';
 const linkedIn = 'https://www.linkedin.com/in/david-turner-6052491a2';
@@ -37,7 +38,7 @@ const projects = [
     imageAlt: 'Validation Ledger dashboard with evidence and decision summaries',
     stack: ['React', 'TypeScript', 'Dexie', 'IndexedDB', 'Vercel'],
     summary: 'Local-first workspace for tracing source evidence through explicit hypotheses and decisions while keeping counterevidence and decision history inspectable.',
-    evidence: 'A production Vercel application and public source demonstrate the evidence model, local-first boundary, explainable scoring, and regression-oriented verification. Practitioner adoption remains under evaluation.',
+    evidence: 'The public demo and source show how claims link to evidence and decisions in a browser-local workspace. Practitioner adoption remains under evaluation.',
     review: 'Evidence and ResearchOps workflow',
   },
   {
@@ -308,32 +309,6 @@ const technicalFlagships = projects.filter((project) =>
 );
 const archiveProjects = projects.filter((project) => !technicalFlagships.includes(project));
 
-const externalProof = [
-  {
-    title: 'LanceDB',
-    text: 'Added native wheels for free-threaded CPython 3.15 while preserving the regular Python build. The hosted dry run validated four platform builds, and LanceDB credited the change in its December 1 beta release.',
-    links: [
-      ['LanceDB PR #4961', 'https://github.com/lancedb/lancedb/pull/4961'],
-      ['Beta release notes', 'https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0'],
-    ],
-  },
-  {
-    title: 'OpenClaw',
-    text: 'Fixed a Workboard dispatch bug where completed cards could hold live owner slots. A maintainer reproduced the failure, compared the fix against the base, and merged it.',
-    links: [['OpenClaw PR #187880', 'https://github.com/openclaw/openclaw/pull/187880']],
-  },
-  {
-    title: 'Grid Dynamics Rosetta',
-    text: 'Removed repeated scanning from a Git command guard. Upstream review challenged behavioral equivalence and added regression requirements before merging the change.',
-    links: [['Rosetta PR #320', 'https://github.com/griddynamics/rosetta/pull/320']],
-  },
-  {
-    title: 'Super Productivity',
-    text: 'Fixed recurring tasks created through the local REST API with partial custom weekdays. The upstream change includes targeted regression coverage.',
-    links: [['Super Productivity PR #11273', 'https://github.com/super-productivity/super-productivity/pull/11273']],
-  },
-];
-
 function App({ pathname = '/' }) {
   const [query, setQuery] = useState('');
   const [status, setStatus] = useState('All');
@@ -399,10 +374,10 @@ function App({ pathname = '/' }) {
         <section id="external-proof" className="external-proof" aria-labelledby="proof-title">
           <div className="section-title">
             <h2 id="proof-title">Selected upstream contributions</h2>
-            <a href={profile + '/atomicdjt/blob/main/writing/external-validation-upstream-review.md'}>Contribution record <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <a href={repoBase + '/blob/main/docs/professional-evidence/contributions.md'}>Contribution record <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
           <div className="proof-grid">
-            {externalProof.map((item) => <ProofCard key={item.title} item={item} />)}
+            {featuredContributions.map((item) => <ProofCard key={item.title} item={item} />)}
           </div>
         </section>
 
@@ -419,7 +394,7 @@ function App({ pathname = '/' }) {
         <section id="case-studies" className="case-study-section" aria-labelledby="case-study-title">
           <div className="section-title">
             <h2 id="case-study-title">Engineering case studies</h2>
-            <a href={caseStudiesRoute}>Read all five case studies <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <a href={caseStudiesRoute}>Browse all case studies <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
           <CaseStudyLinks />
         </section>
