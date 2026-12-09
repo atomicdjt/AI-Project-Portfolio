@@ -12,11 +12,15 @@
       "confidence": "upstream-record",
       "method": "GitHub pull request metadata",
       "name": "Dask",
-      "limitation": "The Read the Docs check reported failure on the checked head. The build failure cause remains to be investigated.",
+      "limitation": "Read the Docs terminated the HTML build for exceeding its time limit. GitHub doctests passed on the same commit.",
       "evidence": [
         [
-          "Upstream check status",
+          "Upstream check status and Read the Docs build link",
           "https://github.com/dask/dask/pull/12742/checks"
+        ],
+        [
+          "GitHub doctests on the same commit",
+          "https://github.com/dask/dask/actions/runs/44197374740/job/134442222889"
         ]
       ]
     },
@@ -86,7 +90,13 @@
       "method": "GitHub pull request metadata",
       "name": "Home Assistant",
       "review": "changes-requested",
-      "limitation": "Maintainer review still requests changes. Local screen-reader testing has limited scope."
+      "limitation": "GitHub still shows changes requested. The Home Assistant PR dashboard reports that the CLA passed. Local screen-reader testing has limited scope.",
+      "evidence": [
+        [
+          "Home Assistant PR dashboard",
+          "https://github.com/home-assistant/frontend/pull/55484#issuecomment-7047695602"
+        ]
+      ]
     },
     {
       "id": "super-productivity/super-productivity/pull/11273",
