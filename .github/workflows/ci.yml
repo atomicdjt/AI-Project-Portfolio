@@ -34,6 +34,9 @@ jobs:
       - name: Audit production dependencies
         run: npm audit --omit=dev
 
+      - name: Check professional evidence inventory
+        run: node scripts/check-professional-evidence.mjs
+
       - name: Check documentation links
         shell: bash
         run: |

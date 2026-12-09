@@ -1,5 +1,5 @@
 const targets = [
-  ['Portfolio Hub', 'https://ai-project-portfolio-portfolio-hub.vercel.app/', 'David Turner | Applied AI & Technical Operations'],
+  ['Portfolio Hub', 'https://ai-project-portfolio-portfolio-hub.vercel.app/', 'David Turner | Applied AI Systems &amp; Software Reliability'],
   ['BuildWorld AI', 'https://buildworld-ai-v01-improvements.vercel.app/', 'BuildWorld AI — Local-First Systems Simulation Lab by David Turner'],
   ['ProcessHarbor', 'https://ai-project-portfolio-opspilot-ai-op.vercel.app/', 'ProcessHarbor Pro — Operations Documentation Toolkit by David Turner'],
   ['WeaveStudio', 'https://weavestudio-nine.vercel.app/', 'WeaveStudio — Local-First Workflow Canvas by David Turner'],
