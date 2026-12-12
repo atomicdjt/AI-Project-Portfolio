@@ -507,7 +507,7 @@ function CaseStudies() {
       <a className="review-back" href="/#case-studies">← Portfolio hub</a>
       <header className="review-hero">
         <h1>Engineering case studies</h1>
-        <p>Five investigations and implementations, with the decisions, validation evidence, and limits behind each.</p>
+        <p>Investigations and implementations with the decisions, validation evidence, and limits behind each.</p>
       </header>
       <nav aria-label="Jump to a case study"><CaseStudyLinks /></nav>
       {caseStudies.map((study) => (
@@ -516,6 +516,19 @@ function CaseStudies() {
             <p>{study.name}</p>
             <h2 id={study.id + '-title'}>{study.title}</h2>
           </header>
+          {study.media && (
+            <section aria-label="Listening and editing demos">
+              <h3>Listen to Outro V6.5</h3>
+              <p>A 53-second recreation of the outro from Pink Floyd’s <i>Comfortably Numb</i>.</p>
+              <audio controls preload="none" aria-label="Outro V6.5" style={{ width: '100%' }} src={study.media.audio} />
+              <h3>Watch the held D edit at 0:39.596</h3>
+              <video controls playsInline preload="none" aria-label="Held D walkthrough" poster={study.media.poster} style={{ display: 'block', width: '100%', maxWidth: '48rem' }}>
+                <source src={study.media.video} type="video/mp4" />
+                <track default kind="captions" srcLang="en" label="English" src={study.media.captions} />
+              </video>
+              <p><a href={study.media.captions}>Read the timed transcript</a></p>
+            </section>
+          )}
           {study.sections.map(([heading, body]) => <section key={heading}><h3>{heading}</h3><p>{body}</p></section>)}
           <ul className="study-sources" aria-label={study.name + ' sources'}>
             {study.links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}

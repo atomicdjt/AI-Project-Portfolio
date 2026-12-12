@@ -27,6 +27,8 @@
 
 ## Fast Review
 
+- [Project Resonance](docs/resonance/README.md) pairs the Outro V6.5 listening demo with a single-note edit and fresh OpenDaw export.
+
 - [LanceDB PR #4961](https://github.com/lancedb/lancedb/pull/4961) added free-threaded CPython 3.15 wheels. See the [hosted four-platform dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052), [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0), and [engineering case studies](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies).
 
 **Independent verification paths:** [Rosetta/CrewAI proof cases](https://github.com/atomicdjt/atomicdjt/blob/main/writing/engineering-proof-cases.md) · [TFB verification report](https://github.com/atomicdjt/trajectory-fidelity-bridge/blob/main/docs/VERIFICATION_REPORT.md) · [Validation Ledger checks](https://github.com/atomicdjt/validation-ledger/blob/main/docs/VALIDATION.md) · [WeaveStudio release verification](https://github.com/atomicdjt/weavestudio/blob/main/docs/RELEASE_VERIFICATION.md) · [Cosmic Atlas scientific reviewer guide](https://github.com/atomicdjt/cosmic-atlas-scientific/blob/main/docs/REVIEWER_QUICKSTART.md).

@@ -1,0 +1,13 @@
+{
+  "native_open_save_reopen": "passed",
+  "native_track_count": 8,
+  "score_notes": 134,
+  "bpm": 63,
+  "clip_length_s": 53,
+  "native_export_loudness_lufs": -14.0,
+  "printed_mix_loudness_lufs": -11.9,
+  "native_render_aligned_residual_dbfs": -170.20281582958117,
+  "playing_stems": 7,
+  "master_residual_dbfs": -147.72601495988937,
+  "lead_freeze_residual_dbfs": -181.27413940429688
+}
