@@ -15,3 +15,5 @@ The lead uses 134 editable MIDI events with note-specific expression in OpenDaw.
 **Render verification.** OpenDaw saved, reopened, and exported the 53-second stereo session. The seven-track sum matched the native export after two samples of alignment. The walkthrough uses a new native export and applies the V6.5 master chain to it. V6.4 and V6.5 both measure −11.9 LUFS integrated.
 
 [Single-note check](../../apps/portfolio-hub/public/resonance/held-D-v64.json) · [OpenDaw verification](../../apps/portfolio-hub/public/resonance/native-v65.json) · [Mix measurements](../../apps/portfolio-hub/public/resonance/mix-v65.json)
+
+[Download the complete project bundle](../../apps/portfolio-hub/public/resonance/project-resonance-bundle.zip?raw=1) or [open the live portfolio case study](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#resonance).

@@ -19,6 +19,7 @@ export const caseStudies = [
       ['Single-note check', '/resonance/held-D-v64.json'],
       ['OpenDaw render check', '/resonance/native-v65.json'],
       ['Mix measurements', '/resonance/mix-v65.json'],
+      ['Download the complete project bundle', '/resonance/project-resonance-bundle.zip'],
       ['Source notes on GitHub', 'https://github.com/atomicdjt/AI-Project-Portfolio/tree/main/docs/resonance'],
     ],
   },
