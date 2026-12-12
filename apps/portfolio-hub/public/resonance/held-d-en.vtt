@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+[V6.2 guitar and band] The highlighted D starts at 0:39.596 and sustains for 1.44 seconds.
+
+00:00:05.000 --> 00:00:10.000
+[V6.4 guitar and band] The same D sustains for 1.26 seconds with irregular vibrato and a gentler release.
+
+00:00:10.000 --> 00:00:13.000
+The editor displays the pitch curve in cents over time. The bend points beneath it can be edited.
+
+00:00:13.000 --> 00:00:16.000
+OpenDaw reads the saved V6.5 session and exports its seven tracks to a fresh stereo WAV.
+
+00:00:16.000 --> 00:00:21.000
+[Fresh V6.5 render] This excerpt comes from the new OpenDaw export after applying the V6.5 master chain.

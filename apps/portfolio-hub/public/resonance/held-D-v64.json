@@ -1,0 +1,37 @@
+{
+  "edit": {
+    "start_s": 39.596,
+    "duration_before_s": 1.44,
+    "duration_after_s": 1.26,
+    "midi": 50,
+    "changed": [
+      "curve",
+      "decay",
+      "dur"
+    ]
+  },
+  "other_notes_unchanged": 133,
+  "identical_backing_stems": 6,
+  "master_lufs_lra_dbtp": [
+    -11.9,
+    1.3,
+    -1.5
+  ],
+  "mp3_lufs_lra_dbtp": [
+    -11.9,
+    1.3,
+    -1.4
+  ],
+  "lead_delta_dbfs": {
+    "0-39.58": -200.0,
+    "39.596-39.74": -114.65,
+    "39.8-41.032": -19.06,
+    "45-53": -200.0
+  },
+  "mix_delta_dbfs": {
+    "0-39.58": -73.27,
+    "39.596-39.74": -75.71,
+    "39.8-41.032": -17.32,
+    "45-53": -73.93
+  }
+}

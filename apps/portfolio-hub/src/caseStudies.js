@@ -1,5 +1,28 @@
 export const caseStudies = [
   {
+    id: 'resonance',
+    name: 'Project Resonance',
+    title: 'An editable guitar performance, from one note to the final mix',
+    summary: 'Listen to Outro V6.5 and see one targeted guitar edit rendered from OpenDaw.',
+    media: {
+      audio: '/resonance/outro-v6.5.mp3',
+      video: '/resonance/held-d-walkthrough.mp4',
+      poster: '/resonance/held-d-poster.jpg',
+      captions: '/resonance/held-d-en.vtt',
+    },
+    sections: [
+      ['The edit', 'At 0:39.596, I asked for a shorter sustain, irregular vibrato and a natural decay on the held D. The note went from 1.44 to 1.26 seconds. The V6.2 and V6.4 auditions isolate that change. Outro V6.5 carries the same lead into the final mix.'],
+      ['How it works', 'OpenDaw stores 134 editable lead notes with expression data. GPT developed the sample-based guitar renderer and DAW integration under my direction. The native session plays the rendered lead and six backing stems. The final mastering pass runs offline.'],
+      ['Verification', 'OpenDaw saved, reopened and exported the 53-second stereo session. The walkthrough plays a fresh export through the V6.5 master chain. The same gain is used for both listening excerpts.'],
+    ],
+    links: [
+      ['Single-note check', '/resonance/held-D-v64.json'],
+      ['OpenDaw render check', '/resonance/native-v65.json'],
+      ['Mix measurements', '/resonance/mix-v65.json'],
+      ['Source notes on GitHub', 'https://github.com/atomicdjt/AI-Project-Portfolio/tree/main/docs/resonance'],
+    ],
+  },
+  {
     id: 'lancedb',
     name: 'LanceDB',
     title: 'Shipping a native wheel for free-threaded Python',
