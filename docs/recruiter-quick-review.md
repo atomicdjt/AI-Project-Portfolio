@@ -2,7 +2,7 @@
 
 ## 60-Second Review Path
 
-1. Start with [External Corroboration](discovery/external-corroboration.md): 16 authored and merged contributions across Grid Dynamics Rosetta (10), Super Productivity (3), OpenClaw (1), and OpenWorldRPGUnreal (2), verified November 5, 2026. The register links every PR and separates merged work from unmerged submissions and comment-only activity, alongside publicly attributed AgentMeasure input and an included synthetic fixture.
+1. Start with [Contribution inventory](professional-evidence/contributions.md): 19 authored and merged contributions across six external repositories, verified December 25, 2026. These include Rosetta (10), Super Productivity (3), OpenWorldRPGUnreal (2), Home Assistant (2), OpenClaw (1) and LanceDB (1). The register links every PR and separates merged work from unmerged submissions and comment-only activity, alongside publicly attributed AgentMeasure input and an included synthetic fixture.
 2. Open the [Portfolio Hub](https://ai-project-portfolio-portfolio-hub.vercel.app/) for visual orientation and direct project routes.
 3. Review [ProcessHarbor](https://ai-project-portfolio-opspilot-ai-op.vercel.app/) for technical operations, SOPs, onboarding, knowledge-base workflows, and documentation role fit.
 4. Review [BuildWorld AI](https://buildworld-ai-v01-improvements.vercel.app/) for technical originality and systems thinking.
@@ -21,7 +21,7 @@ The portfolio is self-directed evidence. The upstream record is third-party-cont
 
 Use [External Corroboration](discovery/external-corroboration.md) for the claim-bounded evidence record and source links. These outcomes establish acceptance of the scoped contributions; they do not imply employment by, or blanket endorsement from, the upstream organizations.
 
-### Verified credit and non-acceptance boundaries (20 October 2026)
+### Historical credit and non-acceptance boundaries (20 October 2026)
 
 The nine upstream merges and explicit AgentMeasure attribution are genuine, bounded evidence. **Do not add the SCITT/Zenodo report to David's authored publications or credit him with its final sign-off, Vaara #590 conformance run, or the delete-the-rule test credited to Rul1an.** [Source-by-source reconciliation](discovery/external-corroboration.md#attribution-and-disposition-reconciliation--verified-20-october-2026) and [SCITT correction](https://github.com/atomicdjt/AI-Project-Portfolio/issues/144) identify the actual credit holders.
 

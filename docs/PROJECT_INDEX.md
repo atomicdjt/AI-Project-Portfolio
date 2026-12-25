@@ -1,5 +1,7 @@
 # Project Index
 
+For current professional evidence, see the [contribution inventory](professional-evidence/contributions.md), [public résumé](resume.md), and [The Silent Failure Problem](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif). The portfolio hub also includes the [Home Assistant case study](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#home-assistant).
+
 This index records public names, source authority, implementation status, Vercel deployment status, and the best reason to review each project. It avoids applying one universal ranking across employer, technical, research, and buyer audiences.
 
 ## Status and Authority Legend

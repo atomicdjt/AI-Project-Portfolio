@@ -1,197 +1,230 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:davidelsey9513@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 206.064 679.2 318.735 690 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt)
+>> /Border [ 0 0 0 ] /Rect [ 54 666.2 82.008 677 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/david-turner-6052491a2)
+>> /Border [ 0 0 0 ] /Rect [ 89.514 666.2 123.534 677 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Length 5783 >>
-stream
-q
-0.10 0.24 0.31 rg
-BT /F2 20 Tf 48 729.0 Td (DAVID TURNER) Tj ET
-BT /F2 9.4 Tf 0.16 0.43 0.49 rg 48 698.0 Td (APPLIED AI SYSTEMS | SOFTWARE RELIABILITY | OPEN-SOURCE ENGINEERING) Tj ET
-0.10 0.24 0.31 rg
-BT /F1 8.3 Tf 48 675.0 Td (Richmond, Virginia | \(804\) 296-4213 | davidelsey9513@gmail.com) Tj ET
-BT /F1 8.3 Tf 48 655.0 Td (github.com/atomicdjt | linkedin.com/in/david-turner-6052491a2 | ai-project-portfolio-portfolio-hub.vercel.app) Tj ET
-0.16 0.43 0.49 RG
-1.4 w
-48 639.0 m 564 639.0 l S
-0.10 0.24 0.31 rg
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 620.0 Td (PROFESSIONAL PROFILE) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 614.0 m 564 614.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 599.5 Td (Independent applied-AI systems builder and open-source contributor focused on developer tooling, agent) Tj ET
-BT /F1 8.8 Tf 48 589.0 Td (interoperability, software reliability, regression testing, and technical documentation. Seventeen authored pull) Tj ET
-BT /F1 8.8 Tf 48 578.5 Td (requests merged into five external GitHub repositories as of December 2, 2026, including LanceDB, OpenClaw, Grid) Tj ET
-BT /F1 8.8 Tf 48 568.0 Td (Dynamics Rosetta, and Super Productivity. Built a published Python utility and browser-local review workflows.) Tj ET
-BT /F1 8.8 Tf 48 557.5 Td (Brings more than seven years of security, asset-protection, and retail-operations experience.) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 546.0 Td (TECHNICAL CAPABILITIES) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 540.0 m 564 540.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 525.5 Td (Software and quality: Python, TypeScript, JavaScript, Git, GitHub Actions, pytest, Vitest, Playwright, CLI tools,) Tj ET
-BT /F1 8.8 Tf 48 515.0 Td (regression and differential testing, CI workflows, JSON/JSONL, SQLite.) Tj ET
-BT /F1 8.8 Tf 48 502.0 Td (AI and systems: AI-assisted development, agent-session normalization, workflow design, human review gates,) Tj ET
-BT /F1 8.8 Tf 48 491.5 Td (evidence traceability, failure-mode analysis, Rust/Python interoperability.) Tj ET
-BT /F1 8.8 Tf 48 478.5 Td (Release and documentation: cross-platform build matrices, wheel ABI and metadata validation, developer guides,) Tj ET
-BT /F1 8.8 Tf 48 468.0 Td (SOPs, architecture notes, incident reporting, troubleshooting, acceptance criteria, reviewer handoffs.) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 456.5 Td (SELECTED ENGINEERING PROJECTS) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 450.5 m 564 450.5 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 436.0 Td (Trajectory Fidelity Bridge - Published Python package and CLI that normalizes supported coding-agent histories to) Tj ET
-BT /F1 8.8 Tf 48 425.5 Td (ATIF with fidelity and loss reporting, schema checks, heuristic redaction, and documented compatibility limits.) Tj ET
-BT /F1 8.8 Tf 48 415.0 Td (Source: github.com/atomicdjt/trajectory-fidelity-bridge) Tj ET
-BT /F1 8.8 Tf 48 402.0 Td (Validation Ledger - Browser-local evidence workspace linking sources to claims, counterevidence, alternatives, and) Tj ET
-BT /F1 8.8 Tf 48 391.5 Td (decisions, with revision-integrity and import checks. Source: github.com/atomicdjt/validation-ledger) Tj ET
-BT /F1 8.8 Tf 48 378.5 Td (WeaveStudio - Local-first visual workflow canvas with source-linked review checkpoints, validated restoration, and) Tj ET
-BT /F1 8.8 Tf 48 368.0 Td (portable Markdown, PDF, and JSON exports. Source: github.com/atomicdjt/weavestudio) Tj ET
-BT /F1 8.8 Tf 48 355.0 Td (BuildWorld AI - Graph-based simulation lab for reproducible experiments, cascade-risk review, optimization) Tj ET
-BT /F1 8.8 Tf 48 344.5 Td (suggestions, and reports. Source: github.com/atomicdjt/buildworld-ai) Tj ET
-BT /F1 8.8 Tf 48 331.5 Td (CrewAI Stripe Recovery Fixture - Python and SQLite test fixture using a local provider double and fault injection) Tj ET
-BT /F1 8.8 Tf 48 321.0 Td (to examine ambiguous responses, retries, concurrency, and conservative recovery; not live-provider validation.) Tj ET
-BT /F1 8.8 Tf 48 310.5 Td (Source: github.com/atomicdjt/crewai-stripe-recovery-fixture) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 299.0 Td (SELECTED EXTERNALLY REVIEWED CONTRIBUTIONS) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 293.0 m 564 293.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 278.5 Td (LanceDB #4961 | Merged November 30, 2026 - Added a separate free-threaded CPython 3.15 wheel-build profile and) Tj ET
-BT /F1 8.8 Tf 48 268.0 Td (release-matrix support while preserving the regular stable-ABI build. The hosted release-wheel dry run passed) Tj ET
-BT /F1 8.8 Tf 48 257.5 Td (build, ABI, wheel-tag, and metadata checks for Linux x86-64, Linux ARM64, macOS ARM64, and Windows x64. Earlier) Tj ET
-BT /F1 8.8 Tf 48 247.0 Td (installed-wheel runtime testing on Windows covered GIL state and concurrent database operations. The dry run) Tj ET
-BT /F1 8.8 Tf 48 236.5 Td (skipped publication and artifact upload. PR: github.com/lancedb/lancedb/pull/4961 | Release notes:) Tj ET
-BT /F1 8.8 Tf 48 226.0 Td (github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0) Tj ET
-BT /F1 8.8 Tf 48 213.0 Td (OpenClaw #187880 | Merged October 29, 2026 - Fixed Workboard dispatch accounting so completed cards retaining) Tj ET
-BT /F1 8.8 Tf 48 202.5 Td (historical running executions no longer occupy live owner capacity. An upstream maintainer compared base and) Tj ET
-BT /F1 8.8 Tf 48 192.0 Td (candidate behavior using synthetic legacy records and a deterministic local provider. PR:) Tj ET
-BT /F1 8.8 Tf 48 181.5 Td (github.com/openclaw/openclaw/pull/187880) Tj ET
-BT /F1 8 Tf 0.34 0.43 0.49 rg 48 165.4 Td (AI tools supported research, implementation, testing, and drafting. I direct the work and take responsibility for) Tj ET
-BT /F1 8 Tf 0.34 0.43 0.49 rg 48 155.8 Td (published changes and claims.) Tj ET
-0.10 0.24 0.31 rg
-Q
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ai-project-portfolio-portfolio-hub.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 131.04 666.2 164.052 677 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Length 5196 >>
-stream
-q
-0.10 0.24 0.31 rg
-BT /F2 8.3 Tf 0.16 0.43 0.49 rg 48 737.0 Td (DAVID TURNER | APPLIED AI SYSTEMS & SOFTWARE RELIABILITY | UPDATED DECEMBER 2, 2026) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.55 w
-48 727.0 m 564 727.0 l S
-0.10 0.24 0.31 rg
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 713.0 Td (ADDITIONAL ACCEPTED CONTRIBUTIONS) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 707.0 m 564 707.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 692.5 Td (17 authored pull requests merged across five external repositories as of December 2, 2026: 10 Grid Dynamics) Tj ET
-BT /F1 8.8 Tf 48 682.0 Td (Rosetta, 3 Super Productivity, 2 OpenWorldRPGUnreal, 1 OpenClaw, and 1 LanceDB. Only authored upstream merges are) Tj ET
-BT /F1 8.8 Tf 48 671.5 Td (counted; contributions to my own repositories and unmerged submissions are excluded. Record:) Tj ET
-BT /F1 8.8 Tf 48 661.0 Td (github.com/atomicdjt/atomicdjt/blob/main/writing/external-validation-upstream-review.md) Tj ET
-BT /F1 8.8 Tf 48 648.0 Td (Grid Dynamics Rosetta #320 - Reworked destructive-command matching to remove quadratic rescanning; a maintainer) Tj ET
-BT /F1 8.8 Tf 48 637.5 Td (checked behavioral equivalence across millions of cases and reproduced approximately linear scaling. Other merged) Tj ET
-BT /F1 8.8 Tf 48 627.0 Td (fixes addressed binary-file publish detection, timeout handling, dataset lookup, review markers, and invalid) Tj ET
-BT /F1 8.8 Tf 48 616.5 Td (input. PR: github.com/griddynamics/rosetta/pull/320) Tj ET
-BT /F1 8.8 Tf 48 603.5 Td (Super Productivity #11273 - Corrected local REST API handling of recurring tasks with partial custom weekdays and) Tj ET
-BT /F1 8.8 Tf 48 593.0 Td (added targeted regression coverage. PR: github.com/super-productivity/super-productivity/pull/11273) Tj ET
-BT /F1 8.8 Tf 48 580.0 Td (AgentMeasure - Credited external review and contributed a synthetic conformance fixture for a scoped) Tj ET
-BT /F1 8.8 Tf 48 569.5 Td (inference-boundary distinction; not authorship of the full specification.) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 558.0 Td (PUBLICATION AND TECHNICAL WRITING) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 552.0 m 564 552.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 537.5 Td (ResearchOps Community | Published October 22, 2026 - "When Research Evidence Stops Surviving Product Decisions,") Tj ET
-BT /F1 8.8 Tf 48 527.0 Td (an externally edited article on evidence preservation in product decision workflows. Additional public writing) Tj ET
-BT /F1 8.8 Tf 48 516.5 Td (includes open-source case studies and agent-session interoperability notes.) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 505.0 Td (PROFESSIONAL EXPERIENCE) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 499.0 m 564 499.0 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 484.5 Td (Signal Security - Security Officer | Oct 2024-Apr 2026) Tj ET
-BT /F1 8.8 Tf 48 471.5 Td (Maintained access, patrol, and escalation procedures; documented factual incident reports and shift handoffs) Tj ET
-BT /F1 8.8 Tf 48 461.0 Td (across variable site requirements.) Tj ET
-BT /F1 8.8 Tf 48 448.0 Td (Best Buy - Retail Warehouse Associate | Nov 2023-Aug 2024; Apr-Sep 2025) Tj ET
-BT /F1 8.8 Tf 48 435.0 Td (Coordinated receiving, inventory placement, order fulfillment, staging, and pickup readiness with accurate process) Tj ET
-BT /F1 8.8 Tf 48 424.5 Td (handoffs.) Tj ET
-BT /F1 8.8 Tf 48 411.5 Td (GardaWorld Security Services - Security Officer | May-Dec 2023) Tj ET
-BT /F1 8.8 Tf 48 398.5 Td (Performed patrols, access monitoring, property checks, and incident escalation; documented procedural exceptions.) Tj ET
-BT /F1 8.8 Tf 48 385.5 Td (Walmart - Asset Protection Investigator | Mar 2022-Jan 2023) Tj ET
-BT /F1 8.8 Tf 48 372.5 Td (Investigated loss-prevention and process gaps and developed practical associate training checklists; contributed) Tj ET
-BT /F1 8.8 Tf 48 362.0 Td (to a team-reported shrink reduction exceeding 20% over approximately two months.) Tj ET
-BT /F1 8.8 Tf 48 349.0 Td (Best Buy - Asset Protection Team Lead | Jun 2018-Mar 2019) Tj ET
-BT /F1 8.8 Tf 48 336.0 Td (Promoted within two months; received Operations MVP and Employee of the Month recognition; coordinated monitoring,) Tj ET
-BT /F1 8.8 Tf 48 325.5 Td (transaction validation, training, and incident response.) Tj ET
-BT /F1 8.8 Tf 48 312.5 Td (Earlier Virginia retail and service roles, 2015-2022: customer-facing operations, inventory, sales, cashiering,) Tj ET
-BT /F1 8.8 Tf 48 302.0 Td (and facility coverage.) Tj ET
-BT /F2 10 Tf 0.16 0.43 0.49 rg 48 290.5 Td (PROFESSIONAL DEVELOPMENT) Tj ET
-0.10 0.24 0.31 rg
-0.78 0.84 0.86 RG
-0.45 w
-48 284.5 m 564 284.5 l S
-0.10 0.24 0.31 rg
-BT /F1 8.8 Tf 48 270.0 Td (Google Prompting Essentials \(2026\) | Duke University Python Scripting \(2026\) | IBM Python Basics for Data Science) Tj ET
-BT /F1 8.8 Tf 48 259.5 Td (\(2026\) | Introduction to Project Management \(2026\) | Business Analysis & Process Management \(2022\)) Tj ET
-BT /F1 8 Tf 0.34 0.43 0.49 rg 48 243.4 Td (Open to remote employment, technical contracts, and collaboration in applied AI, software reliability, technical) Tj ET
-BT /F1 8 Tf 0.34 0.43 0.49 rg 48 233.8 Td (operations, and workflow implementation.) Tj ET
-0.10 0.24 0.31 rg
-Q
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/trajectory-fidelity-bridge)
+>> /Border [ 0 0 0 ] /Rect [ 54 400 174.59 412 ] /Subtype /Link /Type /Annot
+>>
 endobj
-xref
-0 9
-0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000257 00000 n 
-0000000393 00000 n 
-0000000463 00000 n 
-0000000538 00000 n 
-0000006373 00000 n 
-trailer
-<< /Size 9 /Root 1 0 R >>
-startxref
-11621
-%%EOF
 9 0 obj
-<< /Title (David Turner Resume - Applied AI Systems and Software Reliability - December 2026) /Author (David Turner) /Subject (Applied AI systems, software reliability, and open-source engineering) >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/validation-ledger)
+>> /Border [ 0 0 0 ] /Rect [ 54 365 137.91 377 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/weavestudio)
+>> /Border [ 0 0 0 ] /Rect [ 54 330 116.79 342 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/buildworld-ai)
+>> /Border [ 0 0 0 ] /Rect [ 54 295 120.11 307 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/crewai-stripe-recovery-fixture)
+>> /Border [ 0 0 0 ] /Rect [ 54 260 203.49 272 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/home-assistant/frontend/pull/55484)
+>> /Border [ 0 0 0 ] /Rect [ 54 200 222.41 212 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/lancedb/lancedb/pull/4961)
+>> /Border [ 0 0 0 ] /Rect [ 54 165 127.92 177 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/openclaw/openclaw/pull/187880)
+>> /Border [ 0 0 0 ] /Rect [ 54 130 144.6 142 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
+  14 0 R 15 0 R ] /Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/griddynamics/rosetta/pull/320)
+>> /Border [ 0 0 0 ] /Rect [ 54 687 189.05 699 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/super-productivity/super-productivity/pull/11273)
+>> /Border [ 0 0 0 ] /Rect [ 54 652 179.05 664 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md)
+>> /Border [ 0 0 0 ] /Rect [ 432.49 603 527.53 615 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif)
+>> /Border [ 0 0 0 ] /Rect [ 54 557 180.15 569 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904)
+>> /Border [ 0 0 0 ] /Rect [ 54 522 345.2 534 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/Annots [ 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ] /Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+23 0 obj
+<<
+/PageMode /UseNone /Pages 25 0 R /Type /Catalog
+>>
+endobj
+24 0 obj
+<<
+/Author (David Turner) /CreationDate (D:20261225131834-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261225131834-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (David Turner \204 R\351sum\351) /Trapped /False
+>>
+endobj
+25 0 obj
+<<
+/Count 2 /Kids [ 16 0 R 22 0 R ] /Type /Pages
+>>
+endobj
+26 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2304
+>>
+stream
+Gatm<?$##8&q/*0kc/pMh?!lpoC[85+c3+aKE5__[VB-%e@)ci-''<=\A/#D>D=E0'6]edM[>9BmQQ'qFGg.1d"S-AncI`)L6'pe"?hPS#f9=BnJl02=gL;dj`+q[XEJp-YTH-n,4'No,NseHIkVdk8SPq(1k9NJ]ck;tS6rO\'G+>8Tn2[G_%7Y[_&Nfl6B9#'%J9KKk]M6)59Tq5ir:j4pIFoRj%dAHgRf:pf_+:kYUP660Eb^PrAa+ba5(,cJ55La"a#&,rSBO3aho`aFPb((*q]:C@;eg?SmP4+7TU-c/FR2o(T+p:I<f[I0HTW+%D2QN!E%U&:,j(!#/dpp"[S,h^G\#R/EY@H$76@dr`mFKcRTOSlM`jD2He=53L`O&b@hs9J,93#04oFqec!C+3eQ,A9lr=`/YfqIUV74)n*;KZJf<"oK)D9(O3+L_ZO>qhag4;ad=SRMUf'eH*Vt4KlA"3rJDPOt%XZ$G?`j9P)]LaQ6k%9km`,4`ikK3DADZ:Vn1VN?#/tiRfGj'mX7\[sErI_?S4iO2,#[lOgd2sHkZmDJah$^90!Td)f7eOb=PdE2<ibH`DDDIn'$Y(0bk?hNM<-P_For#]?8u]3OV1cj&uZeSZHOVPp*9^OZOR?NlUp:@%59(nQ`/V==,%r=XdkO>b%Us7k*8@9>(OHuk.3q_:?u/bZir!Ljn=h,9BFOI#.Bi.FLr;jS[^7-#R5?q=>cHaZrUoF%^#=M.00p(VBfe7#gKCOQ"*R(eU`P\Sbucg=qHW'``_CYD,A#WBd$sf$8a1=@,,F2_9+.@-\k0r*"8.e8uIY:gOW!B<GJ5S#/OkEJ]/'JfHE&Y?&Q?NjS6&5CXKO_UE+CGd(=5C0q#Ld!,0ma5*]e,.ZU'pkmiL;_6S;D]tK?$P;u;a$SPH+Cj"6Hn4P>OeQPpNW&@OPl>8#fq.cO6K&K5=.*]0UB1>d%p4fg(\W$$8G9sE%Oelj0-amI\^MfotgfA3XeC`IjPWPTG8Y,ldjD;:_1<j&3VXpa`UOCG5$[Rq"67*!W<)0asR;\]upNI_D0lOnnb?VX=.11jjG<osVeNPi*phPg8;4C]=/bS5&k,9&aC2;QN2Pj-aEr!J=CG"1Ro9eTb$NdG(<=?+4?j[<[,]4c:%UVJS,km0@35[]s$8Z*GY7.iI/LZr:hcXYtYcOr'kVEH.fD'@8_Y<$@&p%U7e*E8Ur#3@"<IDF&R7jn9]Z`[XS<4e.$app^%[0PXM?4e3bV@bS>`&a0K@CnQ9.MITjjj=H[X]6e8Lj_^+=Kt:JlJ7*Fg\dt@TfH5PQ3P%0dUq)f].bkmihq9fmG];B3-aA&o'P$B%-OR,$^(%ak5A(2)aeSjA)0b>gm4,h2ZSXV"dm2NhsFON,"nVRut"'$J$Mq0mBPrZs]qt5Xti[$`VQt>q;".lW#!rL.N@j5F9/d\dU.9Y[G7&jH$_Qakg#i>Y].rONSDM=;bhDjBtfg>+8h1ZF4&'bXl.ZONTu%j6=8`a6s*(f)p5*NZr=bHO@o^7W0lIG-7hE*qY"_`Kn^Y"cBm^9#6Pp[KSd+ZCk!!OXqL/@S.VZ(<@fd'bqcU::o_:S!51p^079[$Ndo]`,X!rC0GOcp'o[Z=0<1\#^?\[F$cjs87NZVUodbuXM::)%C=BsimpV"C8m`"l%_7_P=:U4gh`N+HtMM<kcK0nki1m=hElXJL'__rJPWtCg=4m0>`rWHdj>kbM,$P'`iq3#.uPnO@HMA8M)J=-7Z3-s$J,eY<&ql>AiUOW2UXcIW3nmW:)6QV4()Nu1o2Noo9IqZIf[_aIHYNMV?XMO3HR`V#YX6)K=/QZ;'S&+ft<nR'Rg19KN5Qu91@RF+-17J*@o\rX`R!pA4s$Uf&7]YiO!,RbfL;ggPoj2XkOE^W\0:.$8irJ[EagD4M>rV6k>2U]UV\[_t<p\?:L7lEHH\SZkWc5e;A-dJM=&..]+25kkDtl=G-UH5O<O1PLK6Y?S"gk+6i@73=TMYjsT`A-`.rL;IAR'`<m5HV(9NiB)D],o/K*.FIqf8]..6A7OA`O9J`FO=V[%A%CQ_CSdnQ!55Z":CX%fg2.gYL[5j]!i17I'S10J"Qgc.<%t`\m/MW&uQPj=c_JEuFU(d0g_5qA4*OsXK"?&=qQ1?,V_N/cAaa]]:[":\I"roEJP-3:a>g`bk]bK-i=dCIrj7Q.fk.X5@c.Njr"JapheGW[o^1m3&e'2%;Gf-it9V>ck3@="R]Y1bJ!1.+WfnbN'l2.IZ-b1Wt7^ls_bF&u"4s7(o8S)2@\n:YS&clYF#M(f@p&~>endstream
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2347
+>>
+stream
+Gatn'>uU&K&r,lN'jW])>F_gWM4H<0%)fB<J\XhYlif<g\J&a&90SLY:A3:X[@B4l5gGm&DQ(FW>11l<IlW)rZlf^*71O9#K3p8VLgl`'+R1dF0Y<'MG-l[Hb)al;^$X9\h!]>0BXU"Yf%DK/4&NJ2g&ntJpFE!NFA="I_^pT'+g,A`ZdNTon.bWnE*oF).>8oOb3*:YmPZ2*`P!oYqZCI1g2=S[ea8qc]A7^E07NHB\"ier%eSKfM#?Jk;7"ekF\hgDEP!0^6*o&+om6Qq-Yu)(mJV>K6PP64GPQj2_nj6(#daEM317G3lKcjL2qt`$Is8M^F5V=+(_0'BdHu0t%E\B[1es4UBRC!*_e>Er09S[Mkk2D$I^Mmlb54TCLLIY-n+Q8piV:R<'S[Qd\J,N#`f^!$^U3$%fKDc8CZMQ3Sb8Wn4Pkg)Ygj%Li$j]`E'ne?.3Jn[kGZjn*50Fh?@p6p0+!#\*\?Db9ds0o-n)n<e6;-KF*HI#qndVOR"M6CUh@,;TVW@bPi5da$`Ls(`Q!lA:Q@"u?'O2'%q9>K4pB]J/BG]!2/+MP>YDh_?_St:\,SY"L&;DgA"c0R,q9J&o-T6*U/d'i#?$1#;-M/0p?5NeKWPg^baNR?J^:9LW/NtFP@Q_,_;4</Ph(o'oN*Ye>EFTVR_h$`HsiYjP[K:g02![P"t,b+dZa]o2.15mI$Y$GdB,ZK:J7uIrH_`mnBu"%!%6i"q@c;227N^iUWV!W9jLm9`qgg8JS#[O'JLR,c:H&7@@!%_5pS(q[$?o>\`>-(+>on;8QR*FN"E'4;LgIT><+A4Qlu'jZo<07?1p"JK9#0h5:*Geh4J&8/d@hK?n`Y=/@kQMG]Y[ML<%DL2B#pC4@A:Q'$DgNQqBg$_^.oT>2jLh/'<?&6tR]"/QpB#$_[i@.03)@;2_=f%a7YH;m_];QWM&'-"EpYj@FV+.Vln,3EOX?Pd9O^o$Do$3HlO`.P/?.<0m>ghmGWqZTMiq@7$"$M@>ZU9M#VDWAfN`Bkc1>bm@dIHFSu-%P@G(<;0IcDs@dM$O7IpcV)M3c01Tu7=_/n<d58bG:W)%,gtqLI>XI@\!P3Y\h0-G\P"9E*u2gkk@7kh[$n*lLUWm=^Z1]BWD2JPUOjrX@"o?KRJO\Q`BoGfPB/6:j68\FEGnZQW8@;^Qi0crO-5ce6BH6t.*u1nK'\;/>`^A3<C(>5Bj]b$I"UJ<5'8GRp_";h?<.Ne>#(%2#fu)D6\[WZMhM6Iei3nMZkDPZ^e%=0l!#SgZ+7b`ZkNC3P5(F/3B7W5jVI!34A#d<BIPa6,8`CQKLAVdmpi\9PjO"/>R&,Heh8R=Ro7)K]'lE.0ZKtfLOs53:l(l9/atfT6_R<Z#*#WP_4jm:WDrQ3H!G@io"KelX0M^uQqC)u_6`bO40l5@khn8[C?Pnb[ema66$e5C`CFE<\ejOolrja:LGX@1)eM&T&K&:/n;ckPfUUBl8mPpW>KDeihUkn#\J67Q2]sjgX%J,S2YYpC_@$hAFH-^l]:bn@cNh;*rHH&bj.?MLLakp\.iJNQaE*O;,XVEgoU;;:9D#(c('6R0C;6H+5]+9%;GbBDPJRs5N=?+5<C3\$/[;6fV6hR\$I0-(.!UZ5qrN^8P0UZd>jT$6mKO+CGf'BSMLY'!1Fr,*/;88tkeNK^[M$(K;=A;OA-%V*RdW"%:ML"2fs#CCG1[+@s7B6[n2_`jaU9nr$Ea]alM'1.`ZC\V$S$?gB-.E2RbTS'N_jW`p=Fmf8-Y=0(iB_e<FZ"f%sPi%8R<gO+TetUmGSMXjYUG43]%i$=8CrH1pFa%_s7/8<&+o[)mpdRD-r!P-!(rNkV2\T<r.;[/8p4kQRckTB;*,\Tti!gPp?_JdOqA^#e%mnTk[Pp"0>A\GYjI4%%DBHJZYd`Z6p"o@2c3"EEBSCW=<e`edHSf$se@ec>/[:Ri6ic"lf(X[uO[bhH(,LLZJ=*mNrgt%W*5Wp-3+d\h[ls6:77ZSnTI1]2?[[e'g%\$Vt+ZM%@cE_7c.MZAs#"h8X(s_c0`@XaL*Dkko&eauML(l$9)c$*7`$'f'lqD\d*&*G0Sg2LMkr89hX1NQY--h^g`?>ugJ#)V)i!#QNjRTbtFJ'L."+kg?=Jml^FYZhK:E=]asj!S!V.NPQ9)#hl:pqg*u&K,]\b>9o/*3&d+7\\5tV:m+]nN#LWu_E[X>BLtdc#Hb]o[Ek?>KY]R=NEn-#Gm9ZQ.U]4?gd))5mK;&?'?Yq>G[ltjm7\L'SZ9#7]K$GY_Z^3t6=Y#Os"n-eWO2#;:31fHn@Q^U;[>BT<ZnE''tYVu+2Zu@cPEZMRK'7*^sW/^h!r<M~>endstream
 endobj
 xref
-9 1
-0000011866 00000 n 
+0 28
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000494 00000 n 
+0000000658 00000 n 
+0000000849 00000 n 
+0000001044 00000 n 
+0000001233 00000 n 
+0000001413 00000 n 
+0000001588 00000 n 
+0000001765 00000 n 
+0000001959 00000 n 
+0000002147 00000 n 
+0000002326 00000 n 
+0000002508 00000 n 
+0000002797 00000 n 
+0000002980 00000 n 
+0000003182 00000 n 
+0000003424 00000 n 
+0000003661 00000 n 
+0000003905 00000 n 
+0000004148 00000 n 
+0000004218 00000 n 
+0000004515 00000 n 
+0000004583 00000 n 
+0000006979 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R /Info 9 0 R /Prev 11621 >>
+<<
+/ID 
+[<155e2a5b7695489c5c228f219d42e712><155e2a5b7695489c5c228f219d42e712>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 24 0 R
+/Root 23 0 R
+/Size 28
+>>
 startxref
-12082
+9418
 %%EOF

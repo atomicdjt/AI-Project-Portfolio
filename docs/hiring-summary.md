@@ -1,5 +1,7 @@
 # Hiring Summary
 
+As of December 25, 2026, the [contribution inventory](professional-evidence/contributions.md) records 19 authored PRs merged across six external repositories. The [public résumé](resume.md) and [technical writing](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif) provide concise review paths. Open proposals remain separate from merged work.
+
 ## Candidate Positioning
 
 David Turner’s portfolio is strongest when positioned around **AI-assisted technical operations, product prototyping, documentation systems, and research synthesis**.
