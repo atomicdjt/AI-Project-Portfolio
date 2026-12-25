@@ -1,77 +1,24 @@
-# GitHub Profile README Setup
+# GitHub profile synchronization
 
-Last audited: July 4, 2026.
+The [live profile](https://github.com/atomicdjt/atomicdjt) is the source of truth for the profile README. This directory contains a generated portfolio mirror. Its relative image and writing links are expanded to the public profile repository so they work when viewed here.
 
-The public repository is:
+## Refresh the mirror
 
-```text
-https://github.com/atomicdjt/atomicdjt
-```
-
-Use `docs/github-profile/README.md` as the portfolio-maintained draft, then keep the live profile repo synchronized when flagship rankings, live-demo links, or recruiter-facing positioning changes.
-
-## Update The Live Profile README
-
-1. Open the local profile repo:
+From the portfolio repository, with the profile repository checked out alongside it, run
 
 ```bash
-cd ../atomicdjt
+node scripts/sync-profile-mirror.mjs --profile ../atomicdjt/README.md --write
+node scripts/sync-profile-mirror.mjs --profile ../atomicdjt/README.md
 ```
 
-2. Replace `README.md` with the current draft from:
+Review the diff and submit the mirror with the portfolio changes. Update the profile repository separately through its normal review checks. The [contribution evidence checker](../../scripts/check-professional-evidence.mjs) can check or update the generated evidence block in the live profile checkout.
 
-```text
-docs/github-profile/README.md
-```
+## Account settings checked December 25, 2026
 
-3. Review the diff:
+- Display name: David Turner
+- Website: https://ai-project-portfolio-portfolio-hub.vercel.app/
+- Bio: Applied AI and software reliability | Open-source contributor | Python, TypeScript and agent tooling
+- Profile repository topics: `applied-ai`, `github-profile`, `portfolio`, `readme`, `technical-operations`
+- Pinned repositories at the time of review: trajectory-fidelity-bridge, validation-ledger, weavestudio, crewai-stripe-recovery-fixture, buildworld-ai, and AI-Project-Portfolio.
 
-```bash
-git diff -- README.md
-```
-
-4. Commit and push on a review branch:
-
-```bash
-git checkout -b portfolio-audit-upgrade
-git add README.md
-git commit -m "Improve portfolio profile README positioning"
-git push -u origin portfolio-audit-upgrade
-gh pr create --base main --head portfolio-audit-upgrade --title "Improve portfolio profile README positioning" --body "Refreshes the GitHub profile README so it leads with the current flagship portfolio projects, live demos, and review paths."
-```
-
-## Recommended GitHub Profile Bio
-
-Use this bio:
-
-```text
-Applied AI workflow and technical-ops builder shipping deployed local-first tools with documented CI, tests, and case studies.
-```
-
-Manual steps:
-
-1. Go to `https://github.com/atomicdjt`.
-2. Click **Edit profile**.
-3. Replace the current bio with the recommended bio above.
-4. Set the website field to `https://atomicdjt.github.io/AI-Project-Portfolio/`.
-5. Click **Save**.
-
-## Current Account-Level Settings
-
-Applied on July 4, 2026:
-
-- Display name: `David Turner`
-- Profile website: `https://atomicdjt.github.io/AI-Project-Portfolio/`
-- Hireable flag: enabled
-- Profile bio: `Applied AI workflow and technical-ops builder shipping deployed local-first tools with documented CI, tests, and case studies.`
-- Profile README repository homepage: `https://atomicdjt.github.io/AI-Project-Portfolio/`
-- Profile README repository topics: `github-profile`, `portfolio`, `readme`, `applied-ai`, `technical-operations`
-- `buildworld-ai` repository topics: `ai`, `systems-simulation`, `graph-simulation`, `data-visualization`, `react`, `typescript`, `vite`, `netlify`, `local-first`, `portfolio`
-
-## Recommended Pinned Repositories
-
-GitHub profile pinning is account UI-managed when no API mutation is available. Use this order:
-
-1. `AI-Project-Portfolio`
-2. `buildworld-ai`
-3. `atomicdjt`
+Profile pins and account settings are managed in GitHub. Review them when the flagship projects or public positioning change.

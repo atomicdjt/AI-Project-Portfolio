@@ -1,67 +1,60 @@
+<img src="https://raw.githubusercontent.com/atomicdjt/atomicdjt/main/assets/profile-motion.gif" alt="Looping verification animation: David Turner, evidence-led engineering, and a signal moving through source, test, review, and scope around a central claim." width="100%" />
+
 # David Turner
 
-**Applied AI workflow and technical-operations builder creating local-first tools, structured product workflows, documented validation, and transferable software assets.**
+## Applied AI Systems & Software Reliability
 
-I turn ambiguous operational, privacy, research, and documentation problems into reviewable software: typed source, tests, validation notes, case studies, release documentation, live Vercel deployments, and clear handoff materials.
+I build agent tooling and reviewable workflows, investigate software failures, and turn fixes into testable changes. My work spans Python tools, TypeScript applications, and cross-platform release engineering.
 
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live%20on%20Vercel-000000?logo=vercel)](https://ai-project-portfolio-portfolio-hub.vercel.app/)
-[![Main Repository](https://img.shields.io/badge/GitHub-AI%20Project%20Portfolio-111827?logo=github)](https://github.com/atomicdjt/AI-Project-Portfolio)
-[![Deployment Policy](https://img.shields.io/badge/Deployments-Vercel%20Only-000000?logo=vercel)](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/VERCEL_DEPLOYMENT.md)
-[![Audit Snapshot](https://img.shields.io/badge/Audit%20Snapshot-July%202026-475569)](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/public-portfolio-audit-2026-07-14.md)
+[Portfolio](https://ai-project-portfolio-portfolio-hub.vercel.app/) | [Resume and contact](https://ai-project-portfolio-portfolio-hub.vercel.app/#contact) | [LinkedIn](https://www.linkedin.com/in/david-turner-6052491a2) | [Email](mailto:davidelsey9513@gmail.com)
 
-## Choose a Review Path
+## Selected upstream contributions
 
-### Hiring and Technical Review
+GitHub records show 19 authored PRs merged across six external repositories as of December 25, 2026. The [contribution inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) separates merged work from open proposals and review-only contributions.
 
-- **[Live Portfolio Hub](https://ai-project-portfolio-portfolio-hub.vercel.app/):** fastest visual review of deployed applications, source, case studies, and evidence.
-- **[Portfolio repository](https://github.com/atomicdjt/AI-Project-Portfolio):** employer-first catalog of source-backed applications, case studies, verification evidence, and source authority.
-- **[Recruiter Quick Review](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/recruiter-quick-review.md):** shortest evidence-based review sequence.
-- **[Verification Guide](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/verification.md):** repository scripts, deployment evidence, validation boundaries, and reproducibility notes.
-- **[Employer Overview](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/EMPLOYER_OVERVIEW.md):** direct mapping from projects to technical operations, product operations, documentation, and AI-workflow roles.
+<!-- evidence:start -->
+- **[LanceDB PR #4961](https://github.com/lancedb/lancedb/pull/4961)** — Added wheels for free-threaded CPython 3.15 alongside the standard stable-ABI build. A hosted dry run passed build, ABI, and metadata checks on four platform targets. The run skipped artifact upload and publication. The beta release notes separately credit the change. [Hosted wheel dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052). [Beta release notes](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0).
+- **[Home Assistant PR #55484](https://github.com/home-assistant/frontend/pull/55484)** — Fixed keyboard and accessible-name behavior in entity and device pickers. The PR documents NVDA and Chrome reproduction and focused picker regressions. A follow-up addressed integration names in device announcements. The follow-up verified Chromium live-region text and keyboard interaction. Screen-reader speech was not tested for that follow-up. [Merged device-announcement follow-up](https://github.com/home-assistant/frontend/pull/57204).
+- **[OpenClaw PR #187880](https://github.com/openclaw/openclaw/pull/187880)** — Fixed Workboard dispatch when completed cards kept historical executions that held live owner slots. A maintainer reproduced the failure and verified the fix against the base before merging. The comparison covers the reproduced scheduling failure. [Maintainer comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833).
+- **[Grid Dynamics Rosetta PR #320](https://github.com/griddynamics/rosetta/pull/320)** — Removed repeated scanning from a Git command guard and added review-requested regression cases. Upstream review independently compared behavior and scaling before approving the final change. The review establishes behavior for the matcher and tested inputs.
+- **[Super Productivity PR #11273](https://github.com/super-productivity/super-productivity/pull/11273)** — Fixed recurring tasks created through the local REST API with partial custom weekdays. The merged change includes focused regression coverage.
+<!-- evidence:end -->
 
-### Products and Acquisition Assets
+[Contribution inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) · [Upstream review notes](https://github.com/atomicdjt/atomicdjt/blob/main/writing/external-validation-upstream-review.md)
 
-- **[WeaveStudio](https://github.com/atomicdjt/weavestudio):** acquisition-ready local-first workflow product with a consolidated default branch, buyer documentation, browser and unit validation, portable exports, and consent-gated OpenAI/Gemini BYOK assistance.
-- **[WeaveStudio Vercel demo](https://weavestudio-nine.vercel.app/):** canonical public product review and acquisition overview.
-- **[QuoteForge Local](https://quoteforge-local.vercel.app/):** shipped white-label quoting and lead-capture product with ten calculator templates, embed and WordPress paths, licensing, buyer documentation, and release packaging.
+I also contributed reviewer input and a synthetic conformance fixture for [Verovo (formerly AgentMeasure)](https://github.com/roy-tong/Verovo/blob/main/design-rationale/DR-005-evidence-calibrated-consumption-claims.md).
 
-Commercial packaging does not imply revenue, customers, or completed acquisitions unless separately documented.
+## Featured projects
 
-## Flagship Work
+| Project | What you can inspect |
+| --- | --- |
+| [Trajectory Fidelity Bridge](https://github.com/atomicdjt/trajectory-fidelity-bridge) | Python CLI for mapping supported coding-agent transcripts to ATIF and reporting conversion loss. [PyPI package](https://pypi.org/project/atomicdjt-trajectory-fidelity-bridge/) |
+| [Validation Ledger](https://github.com/atomicdjt/validation-ledger) | A browser-local workspace connecting sources, claims, counterevidence, and decisions. [Live demo](https://validation-ledger.vercel.app/) |
+| [WeaveStudio](https://github.com/atomicdjt/weavestudio) | A local-first visual canvas with review checkpoints and portable deliverables. Source is available under a proprietary license. [Live demo](https://weavestudio-nine.vercel.app/) |
+| [CrewAI Stripe Recovery Fixture](https://github.com/atomicdjt/crewai-stripe-recovery-fixture) | Deterministic Python/SQLite tests for retries and uncertain provider responses using a local provider double. |
+| [BuildWorld AI](https://github.com/atomicdjt/buildworld-ai) | A deterministic graph simulation lab with model version, seed, and inputs recorded for reproduction. [Live lab](https://buildworld-ai-v01-improvements.vercel.app/) |
 
-| Project | Best reason to review it | Current evidence |
-| --- | --- | --- |
-| **[WeaveStudio](https://github.com/atomicdjt/weavestudio)** | Most complete product and strongest transfer-ready software asset | [Vercel demo](https://weavestudio-nine.vercel.app/) · [Acquisition overview](https://weavestudio-nine.vercel.app/acquire) |
-| **[BuildWorld AI](https://github.com/atomicdjt/buildworld-ai)** | Most technically original implementation: graph simulation, deterministic engines, cascade analysis, reproducible reports, and SSI scoring | [Vercel demo](https://buildworld-ai-v01-improvements.vercel.app/) · [Repository](https://github.com/atomicdjt/buildworld-ai) |
-| **[RedactReady Pro](https://ai-project-portfolio-redactready-pr.vercel.app/)** | Strongest privacy and document-intelligence workflow | [Live demo](https://ai-project-portfolio-redactready-pr.vercel.app/) · [Case study](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/projects/redactready-pro-hri-os/CASE_STUDY.md) |
-| **[ProcessHarbor](https://ai-project-portfolio-opspilot-ai-op.vercel.app/)** | Clearest evidence for technical operations, SOPs, onboarding, knowledge-base, and documentation roles | [Live deterministic workflow](https://ai-project-portfolio-opspilot-ai-op.vercel.app/) · [Case study](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/projects/opspilot-ai-operations-toolkit/CASE_STUDY.md) |
-| **[ScamShield AI](https://ai-project-portfolio-scamshield-ai.vercel.app/)** | Strongest public-interest safety workflow and explainable local-first risk review | [Live demo](https://ai-project-portfolio-scamshield-ai.vercel.app/) · [Case study](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/projects/scamshield-ai/CASE_STUDY.md) |
-| **[QuoteForge Local](https://quoteforge-local.vercel.app/)** | Strongest evidence of commercial packaging, licensing, implementation guidance, and a buyer-facing release | [Vercel demo](https://quoteforge-local.vercel.app/) · [Product page](https://payhip.com/b/24De9) |
+<img src="https://raw.githubusercontent.com/atomicdjt/atomicdjt/main/assets/systems-landscape-readable.svg" alt="Four project rows covering agent interoperability, evidence review, local-first workflows, and scientific systems" width="100%" />
 
-Additional live employer projects: [RedactReady](https://ai-project-portfolio-redactready-lo.vercel.app/), [LayerForge Studio](https://ai-project-portfolio-layerforge-stu.vercel.app/), [FocusForge](https://ai-project-portfolio-focusforge.vercel.app/), [VariantVision Pro](https://ai-project-portfolio-variantvision.vercel.app/), and [GardenGrid](https://ai-project-portfolio-garden-grid.vercel.app/).
+## Engineering case studies
 
-## Role Alignment
+- [Home Assistant - Making keyboard picker state understandable](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#home-assistant)
+- [The Silent Failure Problem - Testing semantic boundaries](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#silent-failure)
+- [LanceDB - Cross-platform wheel releases and ABI validation](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#lancedb)
+- [OpenClaw - Recovering scheduler capacity](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#openclaw)
+- [Trajectory Fidelity Bridge - Preserving coding-agent history](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#trajectory-fidelity-bridge)
+- [Validation Ledger - Tracing decisions to evidence](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#validation-ledger)
+- [CrewAI Stripe Recovery Fixture - Retrying safely after an ambiguous response](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#crewai-stripe-recovery-fixture)
+- [Verovo - What a provider count establishes](https://github.com/atomicdjt/atomicdjt/blob/main/writing/agentmeasure-inference-boundary.md)
 
-- AI Workflow Specialist
-- Technical Operations
-- Knowledge Operations and Documentation
-- Product Operations
-- Junior Technical Product Analyst
-- Research Operations
+## Working with me
 
-## Technical Focus
+Open to remote employment, technical contracts, and collaboration in applied AI, software reliability, and workflow implementation. I use AI tools for research, coding, tests, and drafting. I direct requirements and verification and take responsibility for published work.
 
-- React, TypeScript, Vite, Next.js, Canvas 2D, browser storage, and Vercel deployment
-- Local-first privacy, safety, portability, and human-review workflows
-- Deterministic analysis with optional, explicitly consented external AI assistance
-- CI-backed linting, type checking, testing, production builds, browser validation, and link checks
-- Employer-facing case studies, buyer handoff materials, scope boundaries, and release documentation
+[The Silent Failure Problem](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif) · [Technical writing](https://github.com/atomicdjt/atomicdjt/tree/main/writing/) | [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) | [November 5 profile archive](https://github.com/atomicdjt/atomicdjt/blob/main/PROFILE-2026-11-05.md)
 
-## Deployment and Source-of-Truth Map
+<div align="center">
 
-- **Deployment policy:** Vercel only for new deployments and redeployments.
-- **Employer portfolio and monorepo applications:** [`atomicdjt/AI-Project-Portfolio`](https://github.com/atomicdjt/AI-Project-Portfolio), authoritative branch `main`.
-- **WeaveStudio product:** [`atomicdjt/weavestudio`](https://github.com/atomicdjt/weavestudio), authoritative branch `main`; `master` is retained only as a compatibility/legacy branch.
-- **BuildWorld AI standalone product:** [`atomicdjt/buildworld-ai`](https://github.com/atomicdjt/buildworld-ai), authoritative branch `main`.
-- **QuoteForge Local product:** private `atomicdjt/quoteforge-local` repository, authoritative branch `main`.
-- **Deployment record:** [`docs/VERCEL_DEPLOYMENT.md`](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/VERCEL_DEPLOYMENT.md).
+<img src="https://raw.githubusercontent.com/atomicdjt/atomicdjt/main/assets/profile-footer-readable.svg" alt="Evidence first. Claims fit the proof." width="100%" />
+
+</div>
