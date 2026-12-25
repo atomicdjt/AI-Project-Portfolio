@@ -27,6 +27,13 @@ The nine upstream merges and explicit AgentMeasure attribution are genuine, boun
 
 Likewise, [OpenClaw #125740](https://github.com/openclaw/openclaw/pull/125740) was closed without merge; [AgentCI #121](https://github.com/jinngimk-lang/agentci/issues/121) remains a candidate rather than adopted work; and the [LocalFirstWeb](https://github.com/mylofi/localfirstweb.dev/pull/102), [Awesome BYOK](https://github.com/yatsyk/awesome-byok-apps/pull/12), and [Awesome Browser-Based Tools](https://github.com/ZihangDong/awesome-browser-based-tools/pull/7) listing PRs remain open. None belongs in accepted-contribution, publication, or live-directory totals.
 
+## Research and reproducibility
+
+- [Project SYNAPSE](https://github.com/atomicdjt/project-synapse-research) publishes frozen synthetic studies and audit tools. The agent retains engineered components.
+- [Allen Neuropixels peer-history](https://github.com/atomicdjt/allen-neuropixels-peer-history) provides a preprint and statistical audits for five selected animals. The preprint has not been peer reviewed or accepted by a journal.
+- [DYNAMOS / SRMTH](https://github.com/atomicdjt/dynamos-srmth-audit) documents a separate numerical reconstruction and its source limitations. The original supplied snapshot is excluded.
+- [Autonomous Computational Discovery Lab](https://github.com/atomicdjt/autonomous-computational-discovery-lab) records local model-based calculations and replay bundles. Numerical checks do not establish experimental accuracy.
+
 ## Best Employer-Facing Evidence
 
 For the separate technical proof path, review [Validation Ledger](https://validation-ledger.vercel.app/) -> [Trajectory Fidelity Bridge](https://pypi.org/project/atomicdjt-trajectory-fidelity-bridge/) -> [BuildWorld AI](https://buildworld-ai-v01-improvements.vercel.app/) -> [WeaveStudio](https://weavestudio-nine.vercel.app/). This is an audience-specific review order, not a universal ranking or adoption claim.

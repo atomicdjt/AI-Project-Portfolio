@@ -405,6 +405,11 @@ function App({ pathname = '/' }) {
           <div className="card-actions">
             <ExternalLink href="https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif">Read on DEV</ExternalLink>
             <ExternalLink href="https://davidturnerwrites.substack.com/p/the-silent-failure-problem-why-passing">Read on Substack</ExternalLink>
+            <ExternalLink href="https://medium.com/@david-turner/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-6bda37e6c10e">Read on Medium</ExternalLink>
+          </div>
+          <p><strong>When Research Evidence Stops Surviving Product Decisions</strong> is published by the ResearchOps Community.</p>
+          <div className="card-actions">
+            <ExternalLink href="https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904">Read in ResearchOps Community</ExternalLink>
           </div>
         </section>
 
