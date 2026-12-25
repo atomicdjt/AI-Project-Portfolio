@@ -399,6 +399,15 @@ function App({ pathname = '/' }) {
           <CaseStudyLinks />
         </section>
 
+        <section id="technical-writing" className="case-study-section" aria-labelledby="writing-title">
+          <div className="section-title"><h2 id="writing-title">Technical writing</h2></div>
+          <p><strong>The Silent Failure Problem</strong> examines how signed zero, integer boundaries and sparse representations challenge software verification.</p>
+          <div className="card-actions">
+            <ExternalLink href="https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif">Read on DEV</ExternalLink>
+            <ExternalLink href="https://davidturnerwrites.substack.com/p/the-silent-failure-problem-why-passing">Read on Substack</ExternalLink>
+          </div>
+        </section>
+
         <section id="capabilities" className="technical-depth" aria-labelledby="capabilities-title">
           <div className="section-title"><h2 id="capabilities-title">Technical capabilities</h2></div>
           <div className="depth-grid">

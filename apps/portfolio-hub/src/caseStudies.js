@@ -1,5 +1,40 @@
 export const caseStudies = [
   {
+    id: 'home-assistant',
+    name: 'Home Assistant',
+    title: 'Making keyboard picker state understandable',
+    summary: 'Two merged accessibility changes cover focus, accessible names and device announcements.',
+    sections: [
+      ['Problem', 'The generic picker keeps focus in its search field while arrow keys move the highlighted option. The original behavior left keyboard users without a clear announcement of the active row or the field name.'],
+      ['Implementation', 'The first change reused the existing status region for highlighted options, named the search field and restored focus after selection. The follow-up passed integration names into device announcements so otherwise similar rows could be distinguished.'],
+      ['Validation', 'The first PR documents NVDA and Chrome reproduction. The follow-up reports five automation-editor Chromium tests, 30 focused unit tests, TypeScript and targeted lint checks. Chromium verified live-region text and keyboard interaction for the follow-up.'],
+      ['Outcome and scope', 'Both PRs merged in December 2026. The follow-up did not test screen-reader speech. The evidence covers the specified picker behavior and test configurations.'],
+    ],
+    links: [
+      ['Merged picker accessibility PR', 'https://github.com/home-assistant/frontend/pull/55484'],
+      ['Merged integration-name follow-up', 'https://github.com/home-assistant/frontend/pull/57204'],
+    ],
+  },
+  {
+    id: 'silent-failure',
+    name: 'The Silent Failure Problem',
+    title: 'Testing semantic boundaries in computational systems',
+    summary: 'A technical article connects signed zero, exact SQL partition boundaries and sparse representations.',
+    sections: [
+      ['Problem', 'An execution can succeed while a transformation violates a property required by a later component. Equality under a SQL predicate, for example, need not imply equivalence under a physical sort comparator.'],
+      ['Approach', 'The article uses DataFusion, Dask and a proposed scikit-learn enhancement to motivate explicit invariants, differential checks, metamorphic relations and property-based tests.'],
+      ['Evidence', 'The article links the proposed changes and provides simplified Python examples. It distinguishes fork CI from upstream acceptance and explains the SQL partition endpoint rules.'],
+      ['Scope', 'The examples illustrate verification techniques. The three upstream proposals were open at the December 25 review, and local test results do not establish upstream acceptance or full production validation.'],
+    ],
+    links: [
+      ['Read on DEV', 'https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif'],
+      ['Canonical Substack article', 'https://davidturnerwrites.substack.com/p/the-silent-failure-problem-why-passing'],
+      ['DataFusion proposal', 'https://github.com/apache/datafusion/pull/28233'],
+      ['Dask proposal', 'https://github.com/dask/dask/pull/12742'],
+      ['scikit-learn proposal', 'https://github.com/scikit-learn/scikit-learn/pull/35380'],
+    ],
+  },
+  {
     id: 'resonance',
     name: 'Project Resonance',
     title: 'An editable guitar performance, from one note to the final mix',

@@ -61,11 +61,13 @@ test('case studies have canonical metadata, deep links, and upstream sources', a
   assert.match(html, /<h1>Engineering case studies<\/h1>/);
   assert.match(html, /<title>Engineering Case Studies \| David Turner<\/title>/);
   assert.ok(html.includes('<link rel="canonical" href="' + origin + '/case-studies"'));
-  for (const id of ['lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture', 'verovo']) {
+  for (const id of ['home-assistant', 'silent-failure', 'lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture', 'verovo']) {
     assert.ok(html.includes('id="' + id + '"'), 'missing article ' + id);
     assert.ok(html.includes('href="/case-studies#' + id + '"'), 'missing navigation to ' + id);
   }
   assert.match(html, /lancedb\/lancedb\/actions\/runs\/45604732052/);
+  assert.match(html, /home-assistant\/frontend\/pull\/57204/);
+  assert.match(html, /davidturnerwrites\.substack\.com\/p\/the-silent-failure-problem-why-passing/);
   const { rewrites } = JSON.parse(await read('../vercel.json'));
   for (const path of ['/case-studies', '/case-studies/']) {
     assert.equal(rewrites.find((rule) => rule.source === path || rule.source === '/(.*)')?.destination, '/case-studies.html');

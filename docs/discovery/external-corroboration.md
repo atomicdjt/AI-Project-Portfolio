@@ -4,7 +4,11 @@ Selected upstream contributions checked: 2026-11-05
 Historical engagement inventory checked: 2026-08-24
 Owner: David Turner (`atomicdjt`)
 
-## Current public evidence
+## Current inventory
+
+The [generated contribution inventory](../professional-evidence/contributions.md) records 19 authored external merges across six repositories as checked December 25, 2026. It includes Home Assistant #55484 and #57204 and LanceDB #4961. Open proposals and third-party attribution are tracked separately.
+
+## Historical public evidence — November 5, 2026
 
 As of November 5, 2026, GitHub's live pull-request records confirm **16 PRs authored by `atomicdjt` and merged into four external repositories**:
 
