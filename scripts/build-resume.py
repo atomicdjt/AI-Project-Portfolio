@@ -44,6 +44,7 @@ p("Richmond, Virginia · (804) 296-4213 · " + link("davidelsey9513@gmail.com", 
   link("Portfolio", "https://ai-project-portfolio-portfolio-hub.vercel.app/"), "contact")
 section("Professional profile")
 p("Independent applied-AI systems builder and open-source contributor focused on developer tooling, agent interoperability, software reliability, regression testing, and technical documentation. As of December 25, 2026, 19 authored PRs had merged across six external repositories. Brings more than seven years of security, asset-protection, and retail-operations experience.")
+p("Public research materials include " + link("Project SYNAPSE", "https://github.com/atomicdjt/project-synapse-research") + " and an " + link("Allen Neuropixels preprint", "https://github.com/atomicdjt/allen-neuropixels-peer-history") + ". The preprint has not been peer reviewed.", "small")
 section("Technical capabilities")
 p("<b>Software and quality</b> — Python, TypeScript, JavaScript, Git, GitHub Actions, pytest, Vitest, Playwright, CLI tools, regression and differential testing, JSON/JSONL, SQLite.")
 p("<b>AI and systems</b> — AI-assisted development, agent-session normalization, workflow design, human review gates, evidence traceability, failure-mode analysis, Rust/Python interoperability.")

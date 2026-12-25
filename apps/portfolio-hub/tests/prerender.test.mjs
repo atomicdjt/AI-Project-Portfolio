@@ -61,7 +61,7 @@ test('case studies have canonical metadata, deep links, and upstream sources', a
   assert.match(html, /<h1>Engineering case studies<\/h1>/);
   assert.match(html, /<title>Engineering Case Studies \| David Turner<\/title>/);
   assert.ok(html.includes('<link rel="canonical" href="' + origin + '/case-studies"'));
-  for (const id of ['home-assistant', 'silent-failure', 'lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture', 'verovo']) {
+  for (const id of ['project-synapse', 'allen-peer-history', 'dynamos-audit', 'autonomous-computational-discovery-lab', 'home-assistant', 'silent-failure', 'lancedb', 'openclaw', 'trajectory-fidelity-bridge', 'validation-ledger', 'crewai-stripe-recovery-fixture', 'verovo']) {
     assert.ok(html.includes('id="' + id + '"'), 'missing article ' + id);
     assert.ok(html.includes('href="/case-studies#' + id + '"'), 'missing navigation to ' + id);
   }

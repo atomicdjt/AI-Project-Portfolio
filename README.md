@@ -46,6 +46,13 @@ These paths document test commands, source artifacts, and limits; a link is **no
 - **[Usability Pilot Kit](docs/portfolio-usability-pilot.md):** ready-to-run, claim-safe research materials for the Portfolio Hub review path.
 - **[July 2026 Public Audit Snapshot](docs/public-portfolio-audit-2026-07-14.md):** historical point-in-time evidence; use the project catalog and deployment map for current authority.
 
+## Research and scientific computing
+
+- [Project SYNAPSE](https://github.com/atomicdjt/project-synapse-research) — Frozen synthetic foraging studies, results and audit tools. The agent retains engineered components and the findings concern simulation.
+- [Allen Neuropixels peer-history preprint](https://github.com/atomicdjt/allen-neuropixels-peer-history) — Manuscript, statistical audit and replay materials for an analysis of five selected animals. The preprint has not been peer reviewed or accepted by a journal.
+- [DYNAMOS / SRMTH numerical audit](https://github.com/atomicdjt/dynamos-srmth-audit) — Public technical note with a separate reconstruction and fixed-seed comparison. The original supplied snapshot is excluded and the note has not been independently peer reviewed.
+- [Autonomous Computational Discovery Lab](https://github.com/atomicdjt/autonomous-computational-discovery-lab) — Local computational workbench with provenance and replay bundles. Numerical checks do not establish experimental accuracy.
+
 ## Writing & Technical Analysis
 
 - **[The Silent Failure Problem: Why Passing Tests Is Not Proof of Correctness](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif)** — technical case studies on DataFusion, Dask and scikit-learn. [Substack canonical](https://davidturnerwrites.substack.com/p/the-silent-failure-problem-why-passing) · [Medium](https://medium.com/@david-turner/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-6bda37e6c10e).

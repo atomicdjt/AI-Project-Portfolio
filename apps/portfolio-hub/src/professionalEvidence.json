@@ -6,7 +6,7 @@
       "kind": "pull-request",
       "visibility": "public",
       "url": "https://github.com/dask/dask/pull/12742",
-      "title": "Preserve integer divisions when reading SQL",
+      "title": "[unsupervised AI] Preserve integer divisions when reading SQL",
       "status": "open",
       "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
@@ -375,7 +375,7 @@
       "url": "https://github.com/TateParker/OpenWorldRPGUnreal/issues/248",
       "title": "[Combat] Wire Fab fantasy sword and hit effects into the test level",
       "status": "open",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -386,7 +386,7 @@
       "url": "https://github.com/Eli-Chandler/atif-lens/issues/2",
       "title": "Independent check of a synthetic ATIF fixture",
       "status": "open",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -397,7 +397,7 @@
       "url": "https://github.com/waldekmastykarz/atifact/issues/21",
       "title": "Claude JSONL interoperability: delayed tool results and adjacent user text",
       "status": "closed",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -408,7 +408,7 @@
       "url": "https://github.com/eddiechu888/agent-trajectory-store/issues/1",
       "title": "Interoperability check: shared synthetic Claude → ATIF fixture",
       "status": "open",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -419,7 +419,7 @@
       "url": "https://github.com/jinngimk-lang/agentci/issues/121",
       "title": "Trajectory/resource breaker corpus: CrewAI #6414 pre-dispatch loop guard",
       "status": "open",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -430,7 +430,7 @@
       "url": "https://github.com/alexanderop/awesome-local-first/issues/68",
       "title": "Suggestion: WeaveStudio — local-first visual workflow canvas",
       "status": "open",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "upstream-record",
       "method": "GitHub issue search record"
     },
@@ -499,7 +499,7 @@
       "url": "https://github.com/atomicdjt/trajectory-fidelity-bridge",
       "title": "Trajectory Fidelity Bridge",
       "status": "released",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository and GitHub release metadata",
       "summary": "Converts supported coding-agent traces to ATIF and reports conversion loss.",
@@ -518,7 +518,7 @@
       "url": "https://github.com/atomicdjt/validation-ledger",
       "title": "Validation Ledger",
       "status": "released",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository and GitHub release metadata",
       "summary": "Links sources, claims, counterevidence, and decisions in a browser-local workspace.",
@@ -537,7 +537,7 @@
       "url": "https://github.com/atomicdjt/weavestudio",
       "title": "WeaveStudio",
       "status": "released",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository and GitHub release metadata",
       "summary": "Visual workflow canvas with review checkpoints and exportable deliverables.",
@@ -556,7 +556,7 @@
       "url": "https://github.com/atomicdjt/buildworld-ai",
       "title": "BuildWorld AI",
       "status": "released",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository and GitHub release metadata",
       "summary": "Seeded graph simulator with reproducible inputs and snapshots.",
@@ -575,7 +575,7 @@
       "url": "https://github.com/atomicdjt/cosmic-atlas-scientific",
       "title": "Cosmic Atlas Scientific",
       "status": "released",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository and GitHub release metadata",
       "summary": "Scientific visualization with versioned artifacts and documented data.",
@@ -594,7 +594,7 @@
       "url": "https://github.com/atomicdjt/crewai-stripe-recovery-fixture",
       "title": "CrewAI Stripe Recovery Fixture",
       "status": "validated-prototype",
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-25",
       "confidence": "repository-record",
       "method": "Public repository, merged fixture change, and documented validation",
       "summary": "Python and SQLite fault-injection fixture for ambiguous provider responses.",
@@ -681,6 +681,156 @@
       "summary": "Proposed clarifying the pre-dispatch ALLOW gate and the post-execution receipt boundary.",
       "limitation": "The documentation proposal remains open and is not evidence of upstream acceptance.",
       "validation": "The proposal links the execution and receipt specifications and identifies inconsistent reference-package examples."
+    },
+    {
+      "id": "scipy/scipy/issues/27391",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/scipy/scipy/issues/27391",
+      "title": "BUG: Shifted/scaled Uniform two-bound CDF returns incorrect values when support endpoints round",
+      "status": "open",
+      "verifiedOn": "2026-12-25",
+      "confidence": "upstream-record",
+      "method": "GitHub issue metadata and author-provided reproduction",
+      "summary": "Reported a floating-point endpoint case for the two-bound Uniform CDF and log-CDF. The issue is open."
+    },
+    {
+      "id": "agronholm/anyio/issues/1576",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/agronholm/anyio/issues/1576",
+      "title": "Memory object stream loses a sent item if the receiving task is cancelled natively after the handoff (asyncio)",
+      "status": "open",
+      "verifiedOn": "2026-12-25",
+      "confidence": "upstream-record",
+      "method": "GitHub issue metadata and author-provided reproduction",
+      "summary": "Reported an asyncio handoff and native-cancellation interleaving. The issue is open."
+    },
+    {
+      "id": "anthropics/claude-agent-sdk-python/issues/1719",
+      "kind": "issue",
+      "visibility": "public",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/issues/1719",
+      "title": "On trio, a write cancelled partway corrupts the next message sent to the CLI",
+      "status": "open",
+      "verifiedOn": "2026-12-25",
+      "confidence": "upstream-record",
+      "method": "GitHub issue metadata and author-provided reproduction",
+      "summary": "Reported a partial-write cancellation case on Trio with a standalone child-process reproduction. The issue is open."
+    },
+    {
+      "id": "atomicdjt/project-synapse-research",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/project-synapse-research",
+      "title": "Project SYNAPSE",
+      "status": "released",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and release metadata",
+      "summary": "CPU-first synthetic foraging studies with frozen configurations, results, analysis code and audit tools.",
+      "limitation": "The agent uses engineered spatial memory and route-derived features. Results are simulated and training seeds are the independent policy replication unit.",
+      "evidence": [
+        [
+          "GitHub release v1.0.0",
+          "https://github.com/atomicdjt/project-synapse-research/releases/tag/v1.0.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/dynamos-srmth-audit",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/dynamos-srmth-audit",
+      "title": "DYNAMOS / SRMTH numerical audit",
+      "status": "released",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and release metadata",
+      "summary": "Public technical note with a separate numerical reconstruction, structural probe and fixed-seed Kepler comparison.",
+      "limitation": "The supplied original snapshot is excluded because redistribution rights were not established. The reconstruction does not fully replay it and the note has not been peer reviewed.",
+      "evidence": [
+        [
+          "GitHub release v1.0.0",
+          "https://github.com/atomicdjt/dynamos-srmth-audit/releases/tag/v1.0.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/allen-neuropixels-peer-history",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/allen-neuropixels-peer-history",
+      "title": "Allen Neuropixels peer-history preprint",
+      "status": "released",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and release metadata",
+      "summary": "Public manuscript, figures, statistical audits and replay materials for a peer-history analysis of five selected animals.",
+      "limitation": "The preprint has not been peer reviewed or accepted by a journal. Full empirical replay requires separate data inputs; the analysis does not establish a causal mechanism.",
+      "evidence": [
+        [
+          "GitHub release v0.1.0",
+          "https://github.com/atomicdjt/allen-neuropixels-peer-history/releases/tag/v0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/fractal-arcology",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/fractal-arcology",
+      "title": "FRACTAL",
+      "status": "released",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and release metadata",
+      "summary": "Blender extension preview for editable, seeded arcology environments with planning and geometry checks.",
+      "limitation": "The preview has bounded validation of planned footprints and connectivity. Structural designs have no engineering certification.",
+      "evidence": [
+        [
+          "GitHub release v0.1.0",
+          "https://github.com/atomicdjt/fractal-arcology/releases/tag/v0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/astra-imperium-playtest",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/astra-imperium-playtest",
+      "title": "ASTRA IMPERIUM playtest",
+      "status": "released",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and release metadata",
+      "summary": "Public Windows x64 strategy-game playtest distribution and feedback tracker.",
+      "limitation": "The build is an unsigned early playtest. Ground warfare, deep politics and late-campaign progression remain incomplete.",
+      "evidence": [
+        [
+          "GitHub release v0.3.0-playtest.1",
+          "https://github.com/atomicdjt/astra-imperium-playtest/releases/tag/v0.3.0-playtest.1"
+        ]
+      ]
+    },
+    {
+      "id": "atomicdjt/autonomous-computational-discovery-lab",
+      "kind": "project",
+      "visibility": "public",
+      "url": "https://github.com/atomicdjt/autonomous-computational-discovery-lab",
+      "title": "Autonomous Computational Discovery Lab",
+      "status": "validated-prototype",
+      "verifiedOn": "2026-12-25",
+      "confidence": "repository-record",
+      "method": "Public repository and documented validation",
+      "summary": "Local scientific-computing workbench recording bounded calculation jobs, source snapshots and replay bundles.",
+      "limitation": "The computations use declared models. Successful checks do not establish experimental accuracy or wet-lab confirmation.",
+      "evidence": [
+        [
+          "Implementation and verification scope",
+          "https://github.com/atomicdjt/autonomous-computational-discovery-lab/blob/main/docs/FEATURE_IMPLEMENTATION_MATRIX.md"
+        ]
+      ]
     }
   ]
 }

@@ -34,10 +34,21 @@ I also contributed reviewer input and a synthetic conformance fixture for [Verov
 | [CrewAI Stripe Recovery Fixture](https://github.com/atomicdjt/crewai-stripe-recovery-fixture) | Deterministic Python/SQLite tests for retries and uncertain provider responses using a local provider double. |
 | [BuildWorld AI](https://github.com/atomicdjt/buildworld-ai) | A deterministic graph simulation lab with model version, seed, and inputs recorded for reproduction. [Live lab](https://buildworld-ai-v01-improvements.vercel.app/) |
 
+## Research and scientific computing
+
+- [Project SYNAPSE](https://github.com/atomicdjt/project-synapse-research) — Frozen synthetic foraging studies, results and audit tools. The agent retains engineered components and the findings concern simulation.
+- [Allen Neuropixels peer-history preprint](https://github.com/atomicdjt/allen-neuropixels-peer-history) — Manuscript, statistical audit and replay materials for an analysis of five selected animals. The preprint has not been peer reviewed or accepted by a journal.
+- [DYNAMOS / SRMTH numerical audit](https://github.com/atomicdjt/dynamos-srmth-audit) — Public technical note with a separate reconstruction and fixed-seed comparison. The original supplied snapshot is excluded and the note has not been independently peer reviewed.
+- [Autonomous Computational Discovery Lab](https://github.com/atomicdjt/autonomous-computational-discovery-lab) — Local computational workbench with provenance and replay bundles. Numerical checks do not establish experimental accuracy.
+
 <img src="https://raw.githubusercontent.com/atomicdjt/atomicdjt/main/assets/systems-landscape-readable.svg" alt="Four project rows covering agent interoperability, evidence review, local-first workflows, and scientific systems" width="100%" />
 
 ## Engineering case studies
 
+- [Project SYNAPSE - Auditing a synthetic foraging experiment](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#project-synapse)
+- [Allen Neuropixels - Checking what a predictive gain can establish](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#allen-peer-history)
+- [DYNAMOS - Separating a reconstruction from its source](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#dynamos-audit)
+- [Computational Discovery Lab - Recording computations for replay](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#autonomous-computational-discovery-lab)
 - [Home Assistant - Making keyboard picker state understandable](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#home-assistant)
 - [The Silent Failure Problem - Testing semantic boundaries](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#silent-failure)
 - [LanceDB - Cross-platform wheel releases and ABI validation](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#lancedb)

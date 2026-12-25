@@ -1,5 +1,65 @@
 export const caseStudies = [
   {
+    id: 'project-synapse',
+    name: 'Project SYNAPSE',
+    title: 'Auditing a synthetic foraging experiment',
+    summary: 'Frozen simulation studies with replayable configurations, results and audit tools.',
+    sections: [
+      ['Question', 'The studies compare a learned goal selector and navigator with engineered reference components in a two-resource simulation.'],
+      ['Method', 'The release includes frozen configurations, synthetic inputs, results and an audit tool for episode grids, gate counts, contrasts and crossed-bootstrap intervals.'],
+      ['Scope', 'The agent retains engineered spatial memory and route-derived features. Episodes from a trained policy are paired observations, and training seeds are the independent replication unit. The results concern simulations.'],
+    ],
+    links: [
+      ['Source and reproduction guide', 'https://github.com/atomicdjt/project-synapse-research'],
+      ['Versioned release', 'https://github.com/atomicdjt/project-synapse-research/releases/tag/v1.0.0'],
+    ],
+  },
+  {
+    id: 'allen-peer-history',
+    name: 'Allen Neuropixels peer-history preprint',
+    title: 'Checking what a predictive gain can establish',
+    summary: 'A public preprint with statistical audits, figures and replay materials.',
+    sections: [
+      ['Question', 'The analysis examines whether conditional peer-history gains identify local recurrence in visual cortex recordings.'],
+      ['Evidence', 'The release includes the manuscript, statistical audit, verification report, literature and data-terms review, and a synthetic replay snapshot.'],
+      ['Scope', 'The empirical analysis covers five selected animals. Full empirical replay requires separately obtained recordings and frozen metadata. The preprint has not been peer reviewed or accepted by a journal, and the analysis does not establish a causal mechanism.'],
+    ],
+    links: [
+      ['Manuscript and verification materials', 'https://github.com/atomicdjt/allen-neuropixels-peer-history'],
+      ['Versioned preprint release', 'https://github.com/atomicdjt/allen-neuropixels-peer-history/releases/tag/v0.1.0'],
+    ],
+  },
+  {
+    id: 'dynamos-audit',
+    name: 'DYNAMOS / SRMTH numerical audit',
+    title: 'Separating a numerical reconstruction from its source',
+    summary: 'A technical note, structural probe and fixed-seed Kepler comparison.',
+    sections: [
+      ['Question', 'The note examines selected benchmark ratios and the symplecticity and reversibility of an adaptive step in a smooth two-body example.'],
+      ['Method', 'A separate reconstruction and fixed-step control support the structural probe. The fixed-seed comparison includes SciPy DOP853 and REBOUND IAS15.'],
+      ['Scope', 'The original supplied snapshot is excluded because redistribution rights were not established. The reconstruction was informed by the source, does not fully replay it, and has not undergone independent peer review.'],
+    ],
+    links: [
+      ['Technical note and claim ledger', 'https://github.com/atomicdjt/dynamos-srmth-audit'],
+      ['Versioned release', 'https://github.com/atomicdjt/dynamos-srmth-audit/releases/tag/v1.0.0'],
+    ],
+  },
+  {
+    id: 'autonomous-computational-discovery-lab',
+    name: 'Autonomous Computational Discovery Lab',
+    title: 'Recording bounded scientific computations for replay',
+    summary: 'A local scientific-computing workbench with a SQLite job ledger and replay bundles.',
+    sections: [
+      ['Implementation', 'The workbench records typed requests, source snapshots, stage attempts, checks and outcome records for supported computational methods. A local CLI and loopback UI use the same execution service.'],
+      ['Verification', 'Accepted outcomes include inputs, environment, logs, data, plots, provenance and a typed replay request in a verified bundle.'],
+      ['Scope', 'The workbench runs calculations under declared models. Passing numerical checks does not establish experimental accuracy or wet-lab confirmation. The prototype is local-only.'],
+    ],
+    links: [
+      ['Source and scope', 'https://github.com/atomicdjt/autonomous-computational-discovery-lab'],
+      ['Implementation matrix', 'https://github.com/atomicdjt/autonomous-computational-discovery-lab/blob/main/docs/FEATURE_IMPLEMENTATION_MATRIX.md'],
+    ],
+  },
+  {
     id: 'home-assistant',
     name: 'Home Assistant',
     title: 'Making keyboard picker state understandable',
