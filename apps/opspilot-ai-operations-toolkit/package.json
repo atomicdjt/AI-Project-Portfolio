@@ -49,10 +49,9 @@
     "gifenc": "^1.0.3",
     "globals": "^17.14.0",
     "pngjs": "^7.0.0",
-    "typescript": "~7.0.2",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.73.0",
     "vite": "^8.3.8",
     "vitest": "^5.1.0"
   }
 }
-
